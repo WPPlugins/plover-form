@@ -1,0 +1,1 @@
+import{getContext as t,store as e}from"@wordpress/interactivity";e("plover-form/form",{state:{get isCurrentStep(){const e=t();return e.currentStep===e.step},get isAfterCurrent(){const e=t();return e.currentStep<e.step},get isBeforeCurrent(){const e=t();return e.currentStep>e.step}}});

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/progress-indicator",
+  "title": "Multi-step progress indicator",
+  "category": "plover-form-blocks",
+  "description": "Show a visual indicator of progress through multi-step forms.",
+  "keywords": [
+    "progress",
+    "step",
+    "form"
+  ],
+  "textdomain": "plover-form",
+  "ancestor": "plover-form/form",
+  "attributes": {
+    "variant": {
+      "type": "string",
+      "default": "line"
+    },
+    "progressColor": {
+      "type": "string"
+    },
+    "progressBackgroundColor": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "interactivity": true,
+    "html": false,
+    "reusable": false,
+    "spacing": {
+      "margin": [
+        "top",
+        "bottom"
+      ],
+      "padding": true
+    },
+    "color": {
+      "text": true,
+      "gradients": true,
+      "__experimentalDefaultControls": {
+        "text": true
+      }
+    }
+  },
+  "usesContext": [
+    "plover-form/form",
+    "plover-form/steps",
+    "plover-form/current-step"
+  ],
+  "viewScriptModule": "file:./view.js",
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.min.css"
+}

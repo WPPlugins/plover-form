@@ -1,0 +1,45 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/steps",
+  "title": "Form Steps",
+  "category": "plover-form-blocks",
+  "description": "Used to organize multiple form steps.",
+  "keywords": [
+    "form",
+    "steps"
+  ],
+  "textdomain": "plover-form",
+  "allowedBlocks": [
+    "plover-form/step"
+  ],
+  "ancestor": [
+    "plover-form/form"
+  ],
+  "attributes": {},
+  "supports": {
+    "html": false,
+    "reusable": false,
+    "color": {
+      "gradients": true,
+      "link": true,
+      "background": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    },
+    "dimensions": {
+      "minHeight": true
+    },
+    "shadow": true,
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.min.css"
+}

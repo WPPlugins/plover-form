@@ -1,0 +1,5879 @@
+# Copyright (C) 2026 WP Plover
+# This file is distributed under the GPLv2.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-19T09:52:19+00:00\n"
+"Project-Id-Version: Plover Form 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plover-form\n"
+"X-Domain: plover-form\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: plover-form.php:3
+#: src/Integrations/Mailers/Message.php:402
+#: src/Services/BlockServiceProvider.php:71
+#: src/Services/PluginServiceProvider.php:205
+#: src/Services/PluginServiceProvider.php:206
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:11
+#: static/packages/admin/components/page.js:32
+msgid "Plover Form"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: plover-form.php:4
+msgid "https://wpplover.com/plugins/plover-form"
+msgstr ""
+
+#. Description of the plugin
+#: plover-form.php:5
+msgid "Build forms entirely out of WordPress blocks. No shortcodes, no heavy page builders – just pure block‑editor power."
+msgstr ""
+
+#. Author of the plugin
+#: plover-form.php:6
+msgid "WP Plover"
+msgstr ""
+
+#. Author URI of the plugin
+#: plover-form.php:7
+msgid "https://www.wpplover.com"
+msgstr ""
+
+#: src/Blocks/Contracts/FieldBlock.php:215
+msgid "Please enter a valid value."
+msgstr ""
+
+#: src/Blocks/FieldEmail.php:26
+msgid "Please enter a valid email address."
+msgstr ""
+
+#. translators: %d minmium number
+#: src/Blocks/FieldNumber.php:45
+#, php-format
+msgid "Please select a value that is no less than %d."
+msgstr ""
+
+#. translators: %d maxmium number
+#: src/Blocks/FieldNumber.php:48
+#, php-format
+msgid "Please select a value that is no more than %d."
+msgstr ""
+
+#: src/Blocks/FieldUrl.php:26
+msgid "Please enter a valid url."
+msgstr ""
+
+#: src/Blocks/Form.php:152
+msgid "This field is required."
+msgstr ""
+
+#: src/Blocks/Form.php:153
+msgid "The form you are trying to submit is empty."
+msgstr ""
+
+#: src/Blocks/Form.php:154
+msgid "Please fill out the form correctly."
+msgstr ""
+
+#: src/Blocks/Form.php:155
+msgid "Connection issue while submitting the form. Check that you are connected to the Internet and try again."
+msgstr ""
+
+#: src/Blocks/Form.php:214
+msgid "Form errors"
+msgstr ""
+
+#: src/Blocks/Form.php:236
+msgid "← Back"
+msgstr ""
+
+#: src/Blocks/FormProgressIndicator.php:71
+#: static/scripts/form-flows/constants.js:111
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:34
+msgid "Completed"
+msgstr ""
+
+#. translators: %s: link to the Captcha settings page.
+#: src/Blocks/HCaptcha.php:72
+#, php-format
+msgid "Please configure the hCaptcha Site Key in the %s."
+msgstr ""
+
+#: src/Blocks/HCaptcha.php:116
+#: src/Blocks/ReCaptcha.php:117
+#: src/Blocks/Turnstile.php:116
+msgid "Captcha settings"
+msgstr ""
+
+#: src/Blocks/HCaptcha.php:144
+msgid "The hCaptcha Secret Key has not yet been configured."
+msgstr ""
+
+#: src/Blocks/HCaptcha.php:158
+msgid "The hCaptcha service connection failed. Please try again later."
+msgstr ""
+
+#: src/Blocks/HCaptcha.php:167
+#: src/Blocks/LegacyCaptchaInput.php:148
+#: src/Blocks/ReCaptcha.php:167
+#: src/Blocks/Turnstile.php:167
+msgid "Please complete the verification."
+msgstr ""
+
+#: src/Blocks/Input.php:68
+#: assets/js/blocks/field-select/index.js:1
+#: assets/js/blocks/field-single-choice/index.js:1
+#: static/blocks/field-select/edit.js:57
+#: static/blocks/field-select/index.js:61
+#: static/blocks/field-single-choice/edit.js:49
+msgid "Select one option"
+msgstr ""
+
+#: src/Blocks/LegacyCaptchaInput.php:109
+#: assets/js/blocks/legacy-captcha-input/index.js:1
+#: static/blocks/legacy-captcha-input/edit.js:151
+msgid "Captcha image"
+msgstr ""
+
+#: src/Blocks/LegacyCaptchaInput.php:156
+msgid "Verification code expired. Please refresh and try again."
+msgstr ""
+
+#: src/Blocks/LegacyCaptchaInput.php:163
+msgid "Incorrect verification code. Please try again."
+msgstr ""
+
+#. translators: %s: link to the Captcha settings page.
+#: src/Blocks/ReCaptcha.php:72
+#, php-format
+msgid "Please configure the Google reCAPTCHA Site Key in the %s."
+msgstr ""
+
+#: src/Blocks/ReCaptcha.php:145
+msgid "The reCAPTCHA Secret Key has not yet been configured."
+msgstr ""
+
+#. translators: %s: link to the Captcha settings page.
+#: src/Blocks/Turnstile.php:72
+#, php-format
+msgid "Please configure the Cloudflare Turnstile Site Key in the %s."
+msgstr ""
+
+#: src/Blocks/Turnstile.php:144
+msgid "The Cloudflare Turnstile Secret Key has not yet been configured."
+msgstr ""
+
+#: src/Blocks/Turnstile.php:158
+msgid "The Turnstile service connection failed. Please try again later."
+msgstr ""
+
+#: src/Controllers/Flow.php:53
+msgid "Limit result set to particular form ID."
+msgstr ""
+
+#. translators: %s: post title
+#. translators: %s is the post title
+#: src/Controllers/Flow.php:150
+#: src/Controllers/Record.php:722
+#: src/Forms/RecordSource.php:91
+#, php-format
+msgid "(trashed) %s"
+msgstr ""
+
+#: src/Controllers/Flow.php:179
+#: src/Controllers/Record.php:858
+msgid "The title of form."
+msgstr ""
+
+#: src/Controllers/Flow.php:189
+#: src/Controllers/Record.php:868
+msgid "The URL to edit the form."
+msgstr ""
+
+#: src/Controllers/Flow.php:199
+msgid "The trigger type of flow."
+msgstr ""
+
+#: src/Controllers/FlowLog.php:118
+msgid "Flow log not found."
+msgstr ""
+
+#: src/Controllers/FlowRun.php:162
+#: src/Controllers/FlowRun.php:181
+#: src/Flows/Engine/Engine.php:131
+msgid "Flow run not found."
+msgstr ""
+
+#: src/Controllers/FlowRun.php:188
+msgid "Internal server error."
+msgstr ""
+
+#: src/Controllers/Form.php:123
+msgid "Request context for plover Forms. Use \"dashboard\" to include dashboard-only fields."
+msgstr ""
+
+#: src/Controllers/Form.php:131
+msgid "Filter forms by whether they have submission. \"true\" returns only forms with submission, \"false\" returns only forms without."
+msgstr ""
+
+#: src/Controllers/Record.php:87
+msgid "Limit results to those matching a string."
+msgstr ""
+
+#: src/Controllers/Record.php:93
+msgid "Limit results to those of a specific parent ID."
+msgstr ""
+
+#: src/Controllers/Record.php:99
+msgid "Limit results to record published before a given ISO8601 compliant date."
+msgstr ""
+
+#: src/Controllers/Record.php:106
+msgid "Limit results to record published after a given ISO8601 compliant date."
+msgstr ""
+
+#: src/Controllers/Record.php:113
+msgid "Limit results to read or unread records."
+msgstr ""
+
+#: src/Controllers/Record.php:119
+#: src/Controllers/Record.php:603
+msgid "Limit results to record submitted from a specific source post ID."
+msgstr ""
+
+#: src/Controllers/Record.php:159
+msgid "Limit result set to items with particular parent IDs."
+msgstr ""
+
+#: src/Controllers/Record.php:167
+msgid "Limit result set to record submitted from a particular source post ID."
+msgstr ""
+
+#: src/Controllers/Record.php:173
+msgid "Limit result set to read or unread record items."
+msgstr ""
+
+#: src/Controllers/Record.php:179
+msgid "Limit result set to test responses (from form preview) or exclude them."
+msgstr ""
+
+#: src/Controllers/Record.php:210
+msgid "Failed to update record read status."
+msgstr ""
+
+#: src/Controllers/Record.php:309
+msgid "No valid records to export."
+msgstr ""
+
+#: src/Controllers/Record.php:331
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:242
+msgid "Could not export your records. Please try again."
+msgstr ""
+
+#. translators: 1: Site title; Used to craft the export filename, eg "MySite - Plover Form Records"
+#: src/Controllers/Record.php:338
+#, php-format
+msgid "%1$s - Plover Form Records"
+msgstr ""
+
+#: src/Controllers/Record.php:465
+msgid "ID"
+msgstr ""
+
+#: src/Controllers/Record.php:466
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:162
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:43
+msgid "Date"
+msgstr ""
+
+#: src/Controllers/Record.php:467
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:132
+msgid "Source"
+msgstr ""
+
+#: src/Controllers/Record.php:468
+msgid "Source URL"
+msgstr ""
+
+#: src/Controllers/Record.php:476
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:183
+msgid "IP Address"
+msgstr ""
+
+#: src/Controllers/Record.php:477
+msgid "Country code"
+msgstr ""
+
+#: src/Controllers/Record.php:478
+msgid "Browser"
+msgstr ""
+
+#: src/Controllers/Record.php:494
+msgid "Bad request"
+msgstr ""
+
+#: src/Controllers/Record.php:499
+msgid "No valid records to delete."
+msgstr ""
+
+#: src/Controllers/Record.php:521
+msgid "Failed to empty spam."
+msgstr ""
+
+#: src/Controllers/Record.php:522
+msgid "Failed to empty trash."
+msgstr ""
+
+#: src/Controllers/Record.php:596
+msgid "Delete at most this many responses, then report whether more remain."
+msgstr ""
+
+#: src/Controllers/Record.php:751
+msgid "The ID for the parent of the post. This refers to the form the submission was come from."
+msgstr ""
+
+#: src/Controllers/Record.php:758
+msgid "The name of the person who submitted the form."
+msgstr ""
+
+#: src/Controllers/Record.php:768
+msgid "The display name of the person who submitted the form. Either the name or the email if the name is not set."
+msgstr ""
+
+#: src/Controllers/Record.php:778
+msgid "The email address of the person who submitted the form."
+msgstr ""
+
+#: src/Controllers/Record.php:788
+msgid "The website URL of the person who submitted the form."
+msgstr ""
+
+#: src/Controllers/Record.php:798
+msgid "The URL of the avatar image for the person who submitted the form."
+msgstr ""
+
+#: src/Controllers/Record.php:808
+msgid "The IP address from which the form was submitted."
+msgstr ""
+
+#: src/Controllers/Record.php:818
+msgid "The country code derived from the IP address."
+msgstr ""
+
+#: src/Controllers/Record.php:828
+msgid "The browser and platform used to submit the form."
+msgstr ""
+
+#: src/Controllers/Record.php:838
+msgid "The title of the page or post where the form was submitted."
+msgstr ""
+
+#: src/Controllers/Record.php:848
+msgid "The URL of the page or post where the form was submitted."
+msgstr ""
+
+#: src/Controllers/Record.php:878
+msgid "Whether the form submission is unread."
+msgstr ""
+
+#: src/Controllers/Record.php:888
+msgid "The custom form fields and their submitted values."
+msgstr ""
+
+#: src/Controllers/Record.php:1139
+msgid "Sorry, you are not allowed to export form records."
+msgstr ""
+
+#: src/Controllers/Record.php:1172
+#: src/Controllers/Record.php:1194
+msgid "Sorry, you cannot view this resource."
+msgstr ""
+
+#: src/Controllers/Record.php:1221
+msgid "Sorry, you cannot delete this resource."
+msgstr ""
+
+#: src/Database/BaseModel.php:349
+msgid "Primary key is missing during update"
+msgstr ""
+
+#. translators: %s is the json last error msg
+#: src/Database/BaseModel.php:516
+#, php-format
+msgid "Failed to JSON-encode field: %s"
+msgstr ""
+
+#: src/Database/QueryBuilder.php:62
+msgid "Invalid table name: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:112
+msgid "Invalid raw select expression: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:122
+msgid "Invalid alias: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:147
+msgid "Invalid operator: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:259
+msgid "Invalid where between arguments."
+msgstr ""
+
+#: src/Database/QueryBuilder.php:347
+msgid "Invalid aggregate function: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:581
+msgid "Inserted data cannot be empty."
+msgstr ""
+
+#: src/Database/QueryBuilder.php:680
+msgid "You must use a WHERE clause to specify the range to be deleted."
+msgstr ""
+
+#: src/Database/QueryBuilder.php:868
+msgid "Failed to JSON-encode value"
+msgstr ""
+
+#: src/Database/QueryBuilder.php:893
+msgid "SQL prepare Failed: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:912
+msgid "SQL execution failed: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:915
+msgid "SQL execution returns false: "
+msgstr ""
+
+#: src/Database/QueryBuilder.php:928
+msgid "Invalid column name: "
+msgstr ""
+
+#: src/Fields/Captcha.php:40
+msgid "Invalid captcha provider."
+msgstr ""
+
+#. translators: %s is the name of a form field
+#: src/Fields/Email.php:23
+#, php-format
+msgid "%s requires a valid email address."
+msgstr ""
+
+#: src/Fields/GeneralField.php:105
+#: assets/js/blocks/label/index.js:1
+#: assets/js/blocks/option/index.js:1
+#: static/blocks/label/edit.js:171
+#: static/blocks/option/edit.js:137
+msgid "(required)"
+msgstr ""
+
+#. translators: %s is the name of a form field
+#: src/Fields/GeneralField.php:215
+#, php-format
+msgid "%s field is required."
+msgstr ""
+
+#. translators: %s is the name of a form field
+#: src/Fields/MultipleChoice.php:23
+#: src/Fields/MultipleChoice.php:32
+#: src/Fields/SingleChoice.php:23
+#: src/Fields/SingleChoice.php:31
+#, php-format
+msgid "%s requires at least one selection."
+msgstr ""
+
+#. translators: %s is the name of a form field
+#: src/Fields/Number.php:22
+#, php-format
+msgid "%s requires a number."
+msgstr ""
+
+#. translators: 1: name of a form field, 2: minimum value.
+#: src/Fields/Number.php:33
+#, php-format
+msgid "%1$s requires a value that is no less than %2$d."
+msgstr ""
+
+#. translators: 1: name of a form field, 2: maximum value.
+#: src/Fields/Number.php:40
+#, php-format
+msgid "%1$s requires a value that is no more than %2$d."
+msgstr ""
+
+#. translators: %s is the name of a form field
+#: src/Fields/Url.php:31
+#, php-format
+msgid "%s: Please enter a valid URL."
+msgstr ""
+
+#. translators: %s is the name of a form field
+#: src/Fields/Url.php:39
+#, php-format
+msgid "%s: Unsupported scheme."
+msgstr ""
+
+#. translators: 1: flow ID 2: record ID, 3: flow run id
+#: src/Flows/Engine/Engine.php:105
+#, php-format
+msgid "Flow [#%1$d] with Record [#%2$d] has been added to the queue, Run ID [#%3$d]."
+msgstr ""
+
+#. translators: %s is the flow run ID
+#: src/Flows/Engine/Engine.php:137
+#, php-format
+msgid "Unable to resume execution of flow run #%s."
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:144
+msgid "Resume the execution of flow."
+msgstr ""
+
+#. translators: 1: flow ID, 2: flow run ID
+#: src/Flows/Engine/Engine.php:203
+#, php-format
+msgid "Flow [#%1$d] is running, Run ID [#%2$d]."
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:209
+#: src/Flows/Entities/Flow.php:112
+msgid "Invalid flow data."
+msgstr ""
+
+#. translators: %s is the node id
+#: src/Flows/Engine/Engine.php:282
+#, php-format
+msgid "Skip undefined node: [%s]."
+msgstr ""
+
+#. translators: %s is the target node id
+#: src/Flows/Engine/Engine.php:306
+#, php-format
+msgid "Jump target node [%s] not found in current branch."
+msgstr ""
+
+#. translators: 1: source node ID, 2: target node ID
+#: src/Flows/Engine/Engine.php:316
+#, php-format
+msgid "Node [%1$s] issue a jump command -> target node id [%2$s]"
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:363
+msgid "The flow was terminated because it exceeded the maximum depth: "
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:377
+msgid "An uncaught serious exception occurred while the flow was running: "
+msgstr ""
+
+#. translators: 1: attempts count, 2: retry time string, 2: seconds before the retry
+#: src/Flows/Engine/Engine.php:416
+#, php-format
+msgid "Flow failed; retry #%1$d scheduled at %2$s (in %3$d seconds)."
+msgstr ""
+
+#. translators: %d is the max execution steps
+#: src/Flows/Engine/Engine.php:450
+#, php-format
+msgid "The execution reached the maximum depth of %d steps for a single run and has been terminated."
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:456
+#: src/Flows/Engine/Engine.php:457
+#: src/Flows/Nodes/End.php:21
+msgid "unknown"
+msgstr ""
+
+#. translators: %s is the node type name
+#: src/Flows/Engine/Engine.php:464
+#, php-format
+msgid "Skip unknown node type: [%s]."
+msgstr ""
+
+#. translators: 1: node ID, 2: node type
+#: src/Flows/Engine/Engine.php:472
+#, php-format
+msgid "Start execution node [%1$s] (%2$s)"
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:492
+msgid "Flow suspended, waiting for wake up."
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:504
+msgid "Flow terminated. Reason: "
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:504
+msgid "Unknown"
+msgstr ""
+
+#. translators: %d is the falied tasks count
+#: src/Flows/Engine/Engine.php:545
+#, php-format
+msgid "Flow steps completed, but %d async task(s) failed."
+msgstr ""
+
+#. translators: %d is the running tasks count
+#: src/Flows/Engine/Engine.php:558
+#, php-format
+msgid "Flow steps completed, waiting for %d async task(s)."
+msgstr ""
+
+#: src/Flows/Engine/Engine.php:566
+msgid "The flow was completed successfully."
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:82
+msgid "Flow not found."
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:107
+msgid "Invalid flow JSON: "
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:162
+msgid "Flow is empty or invalid."
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:170
+msgid "Flow must include a “start” node as starting."
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:174
+msgid "Flow can't have multiple “start” nodes."
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:180
+msgid "Flow must include a “end” node as ending."
+msgstr ""
+
+#: src/Flows/Entities/Flow.php:184
+msgid "Flow can't have multiple “end” nodes."
+msgstr ""
+
+#: src/Flows/Entities/FlowRun.php:277
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:39
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:295
+#: static/scripts/form-flows/layout/flows/use-flow-fields.js:40
+#: static/scripts/form-flows/layout/runs/use-run-fields.js:45
+msgid "(no title)"
+msgstr ""
+
+#. translators: %s is the node id
+#: src/Flows/Nodes/Abort.php:48
+#, php-format
+msgid "Flow aborted by Abort node: [%s]."
+msgstr ""
+
+#: src/Flows/Nodes/Condition.php:31
+msgid "Branch #1"
+msgstr ""
+
+#: src/Flows/Nodes/Condition.php:36
+msgid "Branch #2"
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:105
+msgid "Confirmation link has expired without response."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:109
+msgid "Confirmation was rejected."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:113
+msgid "Confirmation verified successfully."
+msgstr ""
+
+#. translators: %s is the node type name
+#: src/Flows/Nodes/Confirmation.php:127
+#: src/Flows/Nodes/Delay.php:143
+#: src/Flows/Nodes/Jump.php:45
+#: src/Flows/Nodes/Slack.php:108
+#, php-format
+msgid "Skip premium node: [%s], please upgrade your plan."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:150
+msgid "Confirmation: no valid recipient email address."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:169
+msgid "Please confirm to continue"
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:175
+msgid "Please click the link below to verify your email."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:177
+msgid "Confirm & Continue"
+msgstr ""
+
+#. translators: %d is the link expires ttl
+#: src/Flows/Nodes/Confirmation.php:180
+#, php-format
+msgid "This confirmation link expires in %d minutes."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:197
+msgid "Failed to send confirmation email"
+msgstr ""
+
+#. translators: 1: send to emails, 2: expires ttl
+#: src/Flows/Nodes/Confirmation.php:209
+#, php-format
+msgid "Confirmation email sent to %1$s (expires in %2$d minutes)."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:233
+#: src/Flows/Nodes/Confirmation.php:253
+#: src/Flows/Nodes/Confirmation.php:259
+msgid "Verification Failed"
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:233
+msgid "The confirmation link is invalid."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:251
+msgid "Unable to resume the relevant workflow."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:260
+msgid "The confirmation link is expired."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:267
+msgid "Email Verified"
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:268
+msgid "Email confirmed successfully! You can now close this window."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:288
+msgid "The resend link is invalid or has expired."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:289
+#: src/Flows/Nodes/Confirmation.php:301
+#: src/Flows/Nodes/Confirmation.php:312
+#: src/Flows/Nodes/Confirmation.php:335
+#: src/Flows/Nodes/Confirmation.php:352
+msgid "Resend Failed"
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:300
+msgid "Associated workflow run could not be found."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:311
+msgid "This confirmation has already been completed or is no longer pending."
+msgstr ""
+
+#. translators: %d resend ttl
+#: src/Flows/Nodes/Confirmation.php:324
+#, php-format
+msgid "Please wait %d seconds before requesting another confirmation email."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:326
+msgid "Please Slow Down"
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:334
+msgid "Workflow node configuration not found."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:351
+msgid "Failed to resend confirmation email. Please try again later."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:358
+msgid "A new confirmation email has been sent to your inbox. You can close this window."
+msgstr ""
+
+#: src/Flows/Nodes/Confirmation.php:359
+msgid "Email Resent"
+msgstr ""
+
+#: src/Flows/Nodes/Delay.php:76
+msgid "Action Scheduler unavailable, delay node requires a working queue."
+msgstr ""
+
+#. translators: %s is the node ID
+#: src/Flows/Nodes/Delay.php:100
+#, php-format
+msgid "Ignore the expired delay node: [%s]."
+msgstr ""
+
+#. translators: 1: node ID, 2: resume at datetime string, 3: human time
+#: src/Flows/Nodes/Delay.php:127
+#, php-format
+msgid "Delay node [%1$s] scheduled, will resume at %2$s (about %3$s)."
+msgstr ""
+
+#. translators: %s is the node id
+#: src/Flows/Nodes/End.php:24
+#, php-format
+msgid "Reached the end node of the process [%s]"
+msgstr ""
+
+#: src/Flows/Nodes/SendEmail.php:68
+msgid "Send Email: no valid recipient email address."
+msgstr ""
+
+#: src/Flows/Nodes/SendEmail.php:84
+msgid "Failed to send email"
+msgstr ""
+
+#: src/Flows/Nodes/Slack.php:72
+msgid "The message cannot be empty."
+msgstr ""
+
+#: src/Flows/Nodes/Slack.php:85
+msgid "Please specify a Slack channel."
+msgstr ""
+
+#: src/Flows/Nodes/Slack.php:92
+msgid "Please specify a Slack Webhook URL."
+msgstr ""
+
+#: src/Flows/Nodes/Slack.php:103
+msgid "Failed to slack message"
+msgstr ""
+
+#: src/Flows/Queue/Queue.php:292
+#: src/Flows/Queue/Queue.php:295
+msgid "Unknown error"
+msgstr ""
+
+#. translators: 1: operator name, 2: type name
+#: src/Flows/TypedValues/Types/AbstractType.php:111
+#, php-format
+msgid "Operator '%1$s' is not supported by type '%2$s'"
+msgstr ""
+
+#: src/Forms/Record.php:258
+msgid "Invalid record."
+msgstr ""
+
+#: src/Forms/Record.php:510
+msgid "Invalid submission."
+msgstr ""
+
+#: src/Forms/RecordField.php:108
+msgid "Field"
+msgstr ""
+
+#. translators: %s is the post title
+#: src/Forms/RecordSource.php:96
+#, php-format
+msgid "(deleted) %s"
+msgstr ""
+
+#. translators: %s is the search term
+#: src/Forms/RecordSource.php:144
+#, php-format
+msgid "Search results for: %s"
+msgstr ""
+
+#: src/Forms/RecordSource.php:147
+msgid "404 Not Found"
+msgstr ""
+
+#: src/Forms/SyncedForm.php:182
+msgid "This form is a draft and is only visible to you. Publish it to make it visible to site visitors."
+msgstr ""
+
+#: src/Forms/SyncedForm.php:186
+msgid "This form is pending review and is only visible to you. It will be visible to site visitors once approved and published."
+msgstr ""
+
+#. translators: %s: scheduled publish date
+#: src/Forms/SyncedForm.php:192
+#, php-format
+msgid "This form is scheduled for %s and is only visible to you until then."
+msgstr ""
+
+#: src/Forms/SyncedForm.php:208
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:411
+msgid "Edit form"
+msgstr ""
+
+#: src/Forms/Validator.php:50
+#: src/Services/FormServiceProvider.php:476
+#: src/Services/FormServiceProvider.php:484
+#: src/Services/FormServiceProvider.php:497
+msgid "Invalid form."
+msgstr ""
+
+#: src/Forms/Validator.php:95
+msgid "Please fill out at least one field."
+msgstr ""
+
+#: src/Forms/Validator.php:114
+#: src/Forms/Validator.php:120
+msgid "Invalid form reference."
+msgstr ""
+
+#: src/Integrations/Mail.php:89
+#: src/Integrations/Mailers/LogMailer.php:29
+#: src/Integrations/Mailers/SMTPMailer.php:39
+#: src/Integrations/Mailers/WPMailMailer.php:19
+msgid "Invalid message"
+msgstr ""
+
+#: src/Integrations/Mailers/LogMailer.php:34
+msgid "Too many attempts."
+msgstr ""
+
+#: src/Integrations/Mailers/Message.php:400
+msgid "Powered by"
+msgstr ""
+
+#. translators: %s: website URL
+#: src/Integrations/Mailers/Message.php:410
+#, php-format
+msgid "Powered by Plover Form (%s)"
+msgstr ""
+
+#: src/Integrations/Slack.php:99
+msgid "New message from Plover Form"
+msgstr ""
+
+#: src/Integrations/Slack.php:183
+msgid "Slack is not yet connected."
+msgstr ""
+
+#: src/Integrations/Slack.php:189
+#: src/Integrations/Slack.php:632
+msgid "Please select a channel first."
+msgstr ""
+
+#: src/Integrations/Slack.php:228
+msgid "Invalid response."
+msgstr ""
+
+#: src/Integrations/Slack.php:243
+msgid "Please enter a valid webhook URL."
+msgstr ""
+
+#: src/Integrations/Slack.php:418
+msgid "Please provide your Slack Client ID."
+msgstr ""
+
+#: src/Integrations/Slack.php:423
+msgid "Please provide your Slack Client Secret."
+msgstr ""
+
+#: src/Integrations/Slack.php:639
+msgid "Slack test notifications from Plover Form plugin."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:159
+#: src/Services/FlowServiceProvider.php:356
+#: src/Services/FlowServiceProvider.php:357
+#: static/scripts/form-editor/plugins/header-actions.js:47
+#: static/scripts/form-flows/layout/flows/index.js:85
+#: static/scripts/form-flows/layout/page/navigation-tabs.js:31
+msgid "Flows"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:160
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:40
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:164
+#: static/scripts/form-flows/layout/flows/data-table.js:70
+#: static/scripts/form-flows/layout/runs/use-run-fields.js:37
+#: static/scripts/form-settings/layout/flow-settings.js:20
+msgid "Flow"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:161
+msgid "Add New Flow"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:162
+msgid "Edit Flow"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:163
+msgid "New Flow"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:164
+msgid "View Flow"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:165
+msgid "Search Flows"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:166
+msgid "No flows found."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:167
+msgid "Flow updated."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:396
+msgid "Action Scheduler is unavailable."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:409
+msgid "Unable to schedule the test task."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:424
+msgid "The test task has been submitted and is awaiting execution in the background."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:437
+msgid "Testing has not yet begun."
+msgstr ""
+
+#. translators: %d is the failed tasks count
+#: src/Services/FlowServiceProvider.php:468
+#, php-format
+msgid "Flow finished, but %d async task(s) failed."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:488
+msgid "The flow and all async tasks completed successfully."
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:547
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:245
+msgid "Form Title"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:552
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:250
+msgid "Edit Form URL"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:557
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:255
+msgid "Source Page Title"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:562
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:260
+msgid "Source Page URL"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:567
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:266
+msgid "Submission Time"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:576
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:170
+msgid "Flow ID"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:581
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:175
+msgid "Flow Title"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:586
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:180
+msgid "Run ID"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:591
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:186
+msgid "Trigger Time"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:614
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:207
+msgid "Site Title"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:619
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:212
+msgid "Site Tagline"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:624
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:217
+msgid "WordPress URL"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:629
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:222
+msgid "Site URL"
+msgstr ""
+
+#: src/Services/FlowServiceProvider.php:634
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:228
+msgid "Current Time"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:93
+#: src/Services/FormServiceProvider.php:94
+msgid "Form Submissions"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:95
+msgid "Search Submissions"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:96
+#: src/Services/FormServiceProvider.php:97
+msgid "No submissions found"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:132
+#: src/Services/PluginServiceProvider.php:216
+#: src/Services/PluginServiceProvider.php:217
+#: static/scripts/form-dashboard/layout/forms/index.js:90
+#: static/scripts/form-dashboard/layout/page/navigation-tabs.js:31
+msgid "Forms"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:133
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/hooks/use-create-synced-form-on-insertion.js:80
+#: static/scripts/form-dashboard/layout/forms/data-table.js:69
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:110
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:239
+#: static/scripts/form-flows/layout/flows/use-flow-fields.js:64
+msgid "Form"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:134
+#: src/Services/FormServiceProvider.php:135
+msgid "Add Form"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:136
+msgid "New Form"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:137
+msgid "Edit Block Form"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:138
+msgid "View Form"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:139
+msgid "View Forms"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:140
+msgid "All Forms"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:141
+msgid "Search Forms"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:142
+msgid "No forms found."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:143
+msgid "No forms found in Trash."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:144
+msgid "Filter forms list"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:145
+msgid "Forms list navigation"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:146
+msgid "Forms list"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:147
+msgid "Form published."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:148
+msgid "Form published privately."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:149
+msgid "Form reverted to draft."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:150
+msgid "Form scheduled."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:151
+msgid "Form updated."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:153
+#: static/scripts/form-dashboard/layout/single-form-submissions/index.js:55
+msgid "Plover Forms"
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:208
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:464
+msgid "Spam"
+msgstr ""
+
+#. translators: The spam count.
+#: src/Services/FormServiceProvider.php:213
+#, php-format
+msgid "Spam <span class=\"count\">(%s)</span>"
+msgid_plural "Spam <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Services/FormServiceProvider.php:416
+msgid "An error occurred. Please try again later."
+msgstr ""
+
+#: src/Services/FormServiceProvider.php:462
+msgid "Your message has been sent"
+msgstr ""
+
+#: src/Services/IntegrationServiceProvider.php:83
+#: src/Services/IntegrationServiceProvider.php:84
+#: static/scripts/form-integrations/layout/integration/index.js:36
+#: static/scripts/form-integrations/layout/stage/index.js:26
+msgid "Integrations"
+msgstr ""
+
+#: src/Services/PluginServiceProvider.php:225
+#: src/Services/PluginServiceProvider.php:226
+msgid "Settings"
+msgstr ""
+
+#: src/Utils/Token.php:58
+msgid "Token expired."
+msgstr ""
+
+#: src/Utils/Token.php:98
+#: src/Utils/Token.php:102
+msgid "Invalid token."
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:8
+msgid "Verify that you are human"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:13
+msgid "Legacy Captcha"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:14
+msgid "Protects your forms with image or calculation captcha."
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:47
+msgid "reCAPTCHA"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:48
+msgid "Protects your forms with the “I’m not a robot” challenge."
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:79
+#: static/scripts/form-integrations/integrations/captcha/edit.js:54
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:80
+msgid "Privacy-friendly bot protection without visual puzzles."
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:111
+#: static/scripts/form-integrations/integrations/captcha/edit.js:87
+msgid "hCaptcha"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/index.js:1
+#: static/blocks/field-captcha/variations.js:112
+msgid "Privacy-focused bot protection."
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/index.js:1
+#: static/blocks/field-checkbox/edit.js:75
+msgid "Checkbox settings"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/index.js:1
+#: static/blocks/field-checkbox/edit.js:79
+msgid "Checked by default"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/index.js:1
+#: static/blocks/field-checkbox/index.js:43
+msgid "Option"
+msgstr ""
+
+#: assets/js/blocks/field-email/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/field-email/edit.js:19
+#: static/blocks/field-email/index.js:32
+#: static/blocks/form/index.js:54
+#: static/blocks/form/variations.js:51
+#: static/blocks/form/variations.js:110
+#: static/blocks/form/variations.js:167
+#: static/blocks/form/variations.js:249
+#: static/blocks/form/variations.js:324
+#: static/blocks/form/variations.js:411
+#: static/blocks/form/variations.js:518
+msgid "Email"
+msgstr ""
+
+#: assets/js/blocks/field-hidden/index.js:1
+#: static/blocks/field-hidden/edit.js:60
+msgid "Hidden field"
+msgstr ""
+
+#: assets/js/blocks/field-hidden/index.js:1
+#: assets/js/blocks/field-name/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/field-hidden/edit.js:66
+#: static/blocks/field-name/edit.js:31
+#: static/blocks/field-name/index.js:34
+#: static/blocks/field-name/variations.js:11
+#: static/blocks/form/index.js:50
+#: static/blocks/form/variations.js:43
+#: static/blocks/form/variations.js:102
+#: static/blocks/form/variations.js:156
+#: static/blocks/form/variations.js:241
+#: static/blocks/form/variations.js:313
+#: static/blocks/form/variations.js:402
+#: static/blocks/form/variations.js:507
+#: static/scripts/form-dashboard/components/form-name-modal.js:81
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:121
+msgid "Name"
+msgstr ""
+
+#: assets/js/blocks/field-hidden/index.js:1
+#: static/blocks/field-hidden/edit.js:69
+msgid "Internal name used to identify this field in form submission."
+msgstr ""
+
+#: assets/js/blocks/field-hidden/index.js:1
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-hidden/edit.js:80
+#: static/blocks/field-select/options-panel.js:204
+msgid "Value"
+msgstr ""
+
+#: assets/js/blocks/field-hidden/index.js:1
+#: static/blocks/field-hidden/edit.js:83
+msgid "The value that will be submitted with the form."
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/index.js:1
+#: static/blocks/field-multiple-choice/edit.js:48
+msgid "Select multiple options"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/index.js:1
+#: assets/js/blocks/field-single-choice/index.js:1
+#: assets/js/blocks/label/index.js:1
+#: static/blocks/field-multiple-choice/edit.js:49
+#: static/blocks/field-single-choice/edit.js:50
+#: static/blocks/label/edit.js:125
+msgid "Add label…"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/index.js:1
+#: static/blocks/field-multiple-choice/index.js:32
+msgid "Choose several options"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/index.js:1
+#: assets/js/blocks/field-single-choice/index.js:1
+#: static/blocks/field-multiple-choice/index.js:44
+#: static/blocks/field-single-choice/index.js:44
+msgid "Option 1"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/index.js:1
+#: assets/js/blocks/field-single-choice/index.js:1
+#: static/blocks/field-multiple-choice/index.js:50
+#: static/blocks/field-single-choice/index.js:50
+msgid "Option 2"
+msgstr ""
+
+#: assets/js/blocks/field-name/index.js:1
+#: static/blocks/field-name/variations.js:9
+msgid "First name"
+msgstr ""
+
+#: assets/js/blocks/field-name/index.js:1
+#: static/blocks/field-name/variations.js:10
+msgid "Last name"
+msgstr ""
+
+#: assets/js/blocks/field-name/index.js:1
+#: static/blocks/field-name/variations.js:25
+msgid "Collect the site visitor’s name."
+msgstr ""
+
+#: assets/js/blocks/field-name/index.js:1
+#: static/blocks/field-name/variations.js:41
+msgid "Collect the visitor’s first name."
+msgstr ""
+
+#: assets/js/blocks/field-name/index.js:1
+#: static/blocks/field-name/variations.js:73
+msgid "Collect the visitor’s last name."
+msgstr ""
+
+#: assets/js/blocks/field-number/index.js:1
+#: static/blocks/field-number/edit.js:23
+#: static/blocks/field-number/index.js:36
+msgid "Number"
+msgstr ""
+
+#: assets/js/blocks/field-number/index.js:1
+#: static/blocks/field-number/edit.js:40
+#: static/scripts/form-flows/fields/number-field/index.js:46
+msgid "Min"
+msgstr ""
+
+#: assets/js/blocks/field-number/index.js:1
+#: static/blocks/field-number/edit.js:47
+#: static/scripts/form-flows/fields/number-field/index.js:54
+msgid "Max"
+msgstr ""
+
+#: assets/js/blocks/field-number/index.js:1
+#: static/blocks/field-number/edit.js:54
+msgid "Step"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:174
+msgid "Move up"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:181
+msgid "Move down"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:187
+msgid "More options"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:207
+msgid "Duplicate value detected. Each option should have a unique value."
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:211
+msgid "The data submitted for the option when the form is sent."
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:222
+msgid "Group"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:223
+msgid "The label of the option group, used to organize options under a shared category."
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:239
+msgid "Disabled"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:253
+msgid "Remove this option"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:304
+#: static/blocks/field-select/options-panel.js:310
+#, js-format
+msgid "Option %d"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/options-panel.js:386
+msgid "Add option"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/edit.js:51
+#: static/blocks/field-select/index.js:55
+msgid "Select"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/index.js:46
+msgid "Option One"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/index.js:47
+msgid "Option Two"
+msgstr ""
+
+#: assets/js/blocks/field-select/index.js:1
+#: static/blocks/field-select/index.js:48
+msgid "Option Three"
+msgstr ""
+
+#: assets/js/blocks/field-single-choice/index.js:1
+#: static/blocks/field-single-choice/index.js:32
+msgid "Choose an option"
+msgstr ""
+
+#: assets/js/blocks/field-text/index.js:1
+#: static/blocks/field-text/edit.js:19
+#: static/blocks/field-text/index.js:33
+#: static/packages/editor/components/general-field/controls.js:94
+msgid "Text"
+msgstr ""
+
+#: assets/js/blocks/field-textarea/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/field-textarea/edit.js:22
+#: static/blocks/field-textarea/index.js:33
+#: static/blocks/form/index.js:58
+#: static/blocks/form/inspector-controls/index.js:80
+#: static/blocks/form/inspector-controls/index.js:98
+#: static/blocks/form/variations.js:58
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:107
+msgid "Message"
+msgstr ""
+
+#: assets/js/blocks/field-url/index.js:1
+#: static/blocks/field-url/edit.js:19
+#: static/blocks/field-url/index.js:33
+msgid "Website"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/index.js:1
+#: static/blocks/form-progress-indicator/variations.js:8
+msgid "Line progress indicator"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/index.js:1
+#: static/blocks/form-progress-indicator/variations.js:9
+msgid "Display progress as a continuous line"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/index.js:1
+#: static/blocks/form-progress-indicator/variations.js:20
+msgid "Dots progress indicator"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/index.js:1
+#: static/blocks/form-progress-indicator/variations.js:21
+msgid "Display progress as dots for each step"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/index.js:1
+#: static/blocks/form-progress-indicator/edit.js:93
+msgid "Progress color"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/index.js:1
+#: static/blocks/form-progress-indicator/edit.js:99
+msgid "Track color"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form-step-navigation/edit.js:34
+#: static/blocks/form/variations.js:461
+#: static/blocks/form/variations.js:576
+msgid "← Previous"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form-step-navigation/edit.js:36
+#: static/blocks/form/variations.js:463
+#: static/blocks/form/variations.js:578
+msgid "Previous button"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form-step-navigation/edit.js:43
+#: static/blocks/form/variations.js:471
+#: static/blocks/form/variations.js:586
+msgid "Next →"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form-step-navigation/edit.js:45
+#: static/blocks/form/variations.js:472
+#: static/blocks/form/variations.js:587
+msgid "Next button"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form-step-navigation/edit.js:54
+#: static/blocks/form/hooks/use-transform-multistep-form.js:412
+#: static/blocks/form/variations.js:481
+#: static/blocks/form/variations.js:596
+#: static/packages/editor/hooks/use-form-wrapper.js:35
+#: static/scripts/form-editor/entry.js:238
+msgid "Submit"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/index.js:1
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form-step-navigation/edit.js:56
+#: static/blocks/form/hooks/use-transform-multistep-form.js:170
+#: static/blocks/form/variations.js:482
+#: static/blocks/form/variations.js:597
+msgid "Submit button"
+msgstr ""
+
+#. translators: %d is the step number (1, 2, 3, etc.)
+#: assets/js/blocks/form-step/index.js:4
+#: static/blocks/form-step/edit.js:61
+#: static/packages/utils/step-labels.js:24
+#, js-format
+msgid "Step %d"
+msgstr ""
+
+#. translators: %d: Step number
+#: assets/js/blocks/form-step/index.js:6
+#: static/blocks/form-step/edit.js:86
+#, js-format
+msgid "Step %d label"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:21
+msgid "Contact Form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:22
+msgid "Add a contact form to your page."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/index.js:63
+#: static/blocks/form/variations.js:65
+msgid "Contact us"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:77
+msgid "RSVP Form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:78
+msgid "Add a RSVP form to your page."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:118
+#: static/blocks/form/variations.js:179
+msgid "Attending?"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:122
+#: static/blocks/form/variations.js:187
+msgid "Yes"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:123
+#: static/blocks/form/variations.js:191
+msgid "No"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:131
+#: static/blocks/form/variations.js:202
+#: static/blocks/form/variations.js:288
+#: static/blocks/form/variations.js:369
+msgid "Other details"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:138
+#: static/blocks/form/variations.js:210
+msgid "Send RSVP"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:220
+msgid "Registration Form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:221
+msgid "Add a Registration form to your page."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:258
+#: static/blocks/form/variations.js:259
+#: static/blocks/form/variations.js:334
+#: static/blocks/form/variations.js:335
+msgid "AI"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:262
+#: static/blocks/form/variations.js:263
+#: static/blocks/form/variations.js:338
+#: static/blocks/form/variations.js:339
+msgid "Search engine"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:266
+#: static/blocks/form/variations.js:267
+#: static/blocks/form/variations.js:342
+#: static/blocks/form/variations.js:343
+msgid "Social media"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:270
+#: static/blocks/form/variations.js:271
+#: static/blocks/form/variations.js:346
+#: static/blocks/form/variations.js:347
+msgid "Friend or family"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:278
+#: static/blocks/form/variations.js:355
+msgid "How did you hear about us?"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:295
+#: static/blocks/form/variations.js:377
+msgid "Send"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:387
+msgid "Multistep Form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:388
+msgid "Create a form with multiple steps."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:397
+#: static/blocks/form/variations.js:500
+msgid "Step #1"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:420
+#: static/blocks/form/variations.js:530
+msgid "Step #2"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:428
+#: static/blocks/form/variations.js:538
+msgid "What do you need help with?"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:438
+#: static/blocks/form/variations.js:551
+msgid "Step #3"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/variations.js:443
+#: static/blocks/form/variations.js:556
+msgid "✨ That's it! Send it over and we'll take care of the rest."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/utils/create-synced-form.js:38
+#: static/scripts/form-dashboard/components/form-name-modal.js:53
+msgid "Untitled Form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/block-controls/edit-form-toolbar.js:139
+#: static/blocks/form/components/readonly-form/index.js:44
+#: static/scripts/form-dashboard/components/edit-form-button.js:27
+msgid "Edit Form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/components/readonly-form/index.js:50
+msgid "Forms are edited in the Form Editor. Changes will be synced back here."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/components/form-status-notice.js:22
+msgid "Trashed form. Currently hidden from site visitors and not accepting any submission."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/components/form-status-notice.js:30
+msgid "Draft form. Currently hidden from site visitors and not accepting any submission."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/components/form-status-notice.js:38
+msgid "Pending review form. Currently hidden from site visitors until approved and published."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:1
+#: static/blocks/form/components/form-status-notice.js:46
+msgid "Private form. Currently hidden from site visitors."
+msgstr ""
+
+#. translators: %s: scheduled publish date
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:60
+#, js-format
+msgid "Scheduled form. It will be published on %s but will remain hidden from site visitors until then."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:66
+msgid "Scheduled form. It will not be displayed to site visitors until its publish date."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:112
+msgid "Failed to undo. Refresh this page and try again."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:139
+msgid "Form is live and ready to accept submission."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:144
+#: static/packages/admin/hooks/use-delete-items.js:284
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:119
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:139
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:321
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:362
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:96
+msgid "Undo"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:152
+msgid "Failed to publish form. Refresh this page and try again."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:180
+msgid "Form deleted permanently."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:2
+#: static/blocks/form/components/form-status-notice.js:186
+msgid "Failed to delete form permanently. Refresh this page and try again."
+msgstr ""
+
+#. translators: %s: form status
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:216
+#, js-format
+msgid "This form has status \"%s\" and will not be displayed on the frontend until it is published."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:226
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:371
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:89
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:269
+msgid "Publish"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:234
+#: static/scripts/form-dashboard/components/delete-spam-button.js:122
+#: static/scripts/form-dashboard/components/empty-trash-button.js:61
+msgid "Delete"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:253
+msgid "Delete form permanently?"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:258
+msgid "Are you sure you want to delete this form? This action cannot be undone."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:275
+#: static/scripts/form-dashboard/components/create-form-button.js:73
+#: static/scripts/form-dashboard/components/form-name-modal.js:92
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:155
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/index.js:145
+msgid "Cancel"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/form-status-notice.js:286
+msgid "Delete Permanently"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/variation-picker.js:115
+msgid "Start by selecting one of these templates or select an existing form below."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/variation-picker.js:120
+msgid "Start by selecting one of these templates."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/variation-picker.js:176
+msgid "New form created."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/variation-picker.js:207
+msgid "Or select an existing form"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/variation-picker.js:209
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:132
+msgid "Select a form…"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/components/variation-picker.js:213
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:70
+msgid "(Untitled)"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/block-controls/edit-form-toolbar.js:119
+msgid "Failed to create a form. Please try again."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/block-controls/edit-form-toolbar.js:143
+msgid "Convert To Synced"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:68
+msgid "After Submit"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:72
+msgid "Thank you message type"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:84
+msgid "Redirect"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:91
+msgid "Heading"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:106
+msgid "Show submission summary"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:114
+msgid "Show \"Go Back\" link"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:125
+#: static/scripts/form-integrations/integrations/slack/edit.js:158
+msgid "Redirect URL"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/inspector-controls/index.js:138
+msgid "Form ID"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/edit.js:151
+msgid "Plover Form block cannot be nested"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/hooks/use-create-synced-form-on-insertion.js:105
+msgid "New Plover Form created."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/hooks/use-create-synced-form-on-insertion.js:113
+msgid "Failed to create form. Using inline form instead."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/hooks/use-transform-multistep-form.js:417
+msgid "Submit Button"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/edit.js:419
+msgid "You don't have permission to edit this form."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/edit.js:422
+msgctxt "synced form error"
+msgid "The referenced form could not be found."
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/index.js:39
+msgid "Classic"
+msgstr ""
+
+#: assets/js/blocks/form/index.js:3
+#: static/blocks/form/index.js:40
+msgid "Shift"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/index.js:1
+#: static/blocks/hcaptcha/controls.js:17
+msgid "hCaptcha Settings"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/index.js:1
+#: static/blocks/hcaptcha/controls.js:21
+msgid "Upgrade to unlock hCaptcha block"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/index.js:1
+#: static/blocks/hcaptcha/controls.js:22
+msgid "Upgrade to the Premium plan to add privacy-focused bot protection block to your forms."
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/index__premium_only.js:1
+#: assets/js/blocks/recaptcha/index__premium_only.js:1
+#: assets/js/blocks/turnstile/index__premium_only.js:1
+#: static/blocks/hcaptcha/index__premium_only.js:26
+#: static/blocks/recaptcha/index__premium_only.js:26
+#: static/blocks/turnstile/index__premium_only.js:26
+msgid "Theme"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/index__premium_only.js:1
+#: assets/js/blocks/recaptcha/index__premium_only.js:1
+#: assets/js/blocks/turnstile/index__premium_only.js:1
+#: static/blocks/hcaptcha/index__premium_only.js:32
+#: static/blocks/recaptcha/index__premium_only.js:32
+#: static/blocks/turnstile/index__premium_only.js:36
+msgid "Light"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/index__premium_only.js:1
+#: assets/js/blocks/recaptcha/index__premium_only.js:1
+#: assets/js/blocks/turnstile/index__premium_only.js:1
+#: static/blocks/hcaptcha/index__premium_only.js:36
+#: static/blocks/recaptcha/index__premium_only.js:36
+#: static/blocks/turnstile/index__premium_only.js:40
+msgid "Dark"
+msgstr ""
+
+#: assets/js/blocks/legacy-captcha-input/index.js:1
+#: static/blocks/legacy-captcha-input/controls.js:15
+msgid "Captcha Settings"
+msgstr ""
+
+#: assets/js/blocks/legacy-captcha-input/index.js:1
+#: static/blocks/legacy-captcha-input/controls.js:18
+#: static/blocks/legacy-captcha-input/controls.js:19
+msgid "Captcha mode"
+msgstr ""
+
+#: assets/js/blocks/legacy-captcha-input/index.js:1
+#: static/blocks/legacy-captcha-input/controls.js:25
+msgid "String"
+msgstr ""
+
+#: assets/js/blocks/legacy-captcha-input/index.js:1
+#: static/blocks/legacy-captcha-input/controls.js:28
+msgid "Math"
+msgstr ""
+
+#: assets/js/blocks/option/index.js:1
+#: static/blocks/option/edit.js:118
+msgid "Add label..."
+msgstr ""
+
+#: assets/js/blocks/recaptcha/index.js:1
+#: static/blocks/recaptcha/controls.js:17
+msgid "reCAPTCHA Settings"
+msgstr ""
+
+#: assets/js/blocks/recaptcha/index.js:1
+#: static/blocks/recaptcha/controls.js:21
+msgid "Upgrade to unlock reCAPTCHA block"
+msgstr ""
+
+#: assets/js/blocks/recaptcha/index.js:1
+#: static/blocks/recaptcha/controls.js:22
+msgid "Upgrade to the Premium plan to add the reCAPTCHA block to protects your forms with the “I’m not a robot” challenge."
+msgstr ""
+
+#: assets/js/blocks/turnstile/index.js:1
+#: static/blocks/turnstile/controls.js:17
+msgid "Turnstile Settings"
+msgstr ""
+
+#: assets/js/blocks/turnstile/index.js:1
+#: static/blocks/turnstile/controls.js:21
+msgid "Upgrade to unlock Turnstile block"
+msgstr ""
+
+#: assets/js/blocks/turnstile/index.js:1
+#: static/blocks/turnstile/controls.js:22
+msgid "Upgrade to the Premium plan to add the Privacy-friendly bot block protection without visual puzzles."
+msgstr ""
+
+#: assets/js/blocks/turnstile/index__premium_only.js:1
+#: static/blocks/turnstile/index__premium_only.js:32
+#: static/packages/editor/components/general-field/controls.js:116
+msgid "Auto"
+msgstr ""
+
+#: static/packages/admin/components/datetime-input.js:65
+msgid "Now"
+msgstr ""
+
+#: static/packages/admin/components/datetime-input.js:69
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:21
+msgid "Tomorrow"
+msgstr ""
+
+#: static/packages/admin/components/datetime-input.js:73
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:20
+msgid "Yesterday"
+msgstr ""
+
+#: static/packages/admin/components/datetime-input.js:92
+msgid "clear date"
+msgstr ""
+
+#: static/packages/admin/components/password.js:38
+msgid "Remove Password"
+msgstr ""
+
+#: static/packages/admin/components/prompt.js:7
+msgid "Your changes may not be saved."
+msgstr ""
+
+#: static/packages/admin/components/record-navigation.js:73
+msgid "Previous"
+msgstr ""
+
+#: static/packages/admin/components/record-navigation.js:80
+msgid "Next"
+msgstr ""
+
+#: static/packages/admin/components/record-navigation.js:87
+msgid "Close"
+msgstr ""
+
+#: static/packages/admin/components/rich-text/variable.js:77
+msgid "Insert an variable"
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:28
+msgid "Please invite your bot to the private channel before sending a message."
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:53
+#: static/scripts/form-integrations/integrations/slack/edit.js:55
+msgid "Failed to load the Slack integration status."
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:72
+msgid "The channel list has been refreshed."
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:78
+msgid "Failed to refresh the channel."
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:99
+#: static/packages/admin/components/slack/slack-channel-select.js:105
+msgid "Test message sent."
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:124
+#: static/scripts/form-dashboard/constants.js:57
+msgid "Private"
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:125
+msgid "Public"
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:151
+msgid "Refresh"
+msgstr ""
+
+#: static/packages/admin/components/slack/slack-channel-select.js:162
+msgid "Send Test Message"
+msgstr ""
+
+#: static/packages/admin/components/variable-input/index.js:142
+msgid "You can use # to reference a form field value."
+msgstr ""
+
+#. translators: 1: number of updated items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:131
+#, js-format
+msgid "%1$d %2$s status updated."
+msgid_plural "%1$d %2$s status updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of failed items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:149
+#, js-format
+msgid "%1$d %2$s status updates failed."
+msgid_plural "%1$d %2$s status updates failed."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of updated items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:187
+#, js-format
+msgid "%1$d %2$s restored as %3$s."
+msgid_plural "%1$d %2$s restored as %3$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of failed items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:199
+#, js-format
+msgid "Could not restore %1$d %2$s."
+msgid_plural "Could not restore %1$d %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of trashed items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:293
+#, js-format
+msgid "%1$d %2$s moved to trash."
+msgid_plural "%1$d %2$s moved to trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of failed items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:311
+#, js-format
+msgid "Could not move %1$d %2$s to trash."
+msgid_plural "Could not move %1$d %2$s to trash."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of deleted items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:410
+#, js-format
+msgid "%1$d %2$s deleted permanently."
+msgid_plural "%1$d %2$s deleted permanently."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of failed items. 2: item label (singular or plural).
+#: static/packages/admin/hooks/use-delete-items.js:428
+#, js-format
+msgid "Could not permanently delete %1$d %2$s."
+msgid_plural "Could not permanently delete %1$d %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/packages/admin/hooks/use-delete-items.js:451
+msgid "Could not delete items permanently."
+msgstr ""
+
+#: static/packages/admin/store/actions.js:70
+msgid "Saving your changes..."
+msgstr ""
+
+#: static/packages/admin/store/actions.js:81
+msgid "Changes saved!"
+msgstr ""
+
+#: static/packages/admin/store/actions.js:88
+msgid "Something went wrong. Please try again later."
+msgstr ""
+
+#: static/packages/editor/components/add-step-controls.js:78
+msgid "Add"
+msgstr ""
+
+#: static/packages/editor/components/add-step-controls.js:82
+msgid "Add step"
+msgstr ""
+
+#: static/packages/editor/components/add-step-controls.js:95
+msgid "Add step before"
+msgstr ""
+
+#: static/packages/editor/components/add-step-controls.js:110
+msgid "Add step after"
+msgstr ""
+
+#: static/packages/editor/components/add-step-controls.js:121
+msgid "Add at the beginning"
+msgstr ""
+
+#: static/packages/editor/components/add-step-controls.js:132
+msgid "Add at the end"
+msgstr ""
+
+#: static/packages/editor/components/captcha-preview/index.js:59
+msgid "Upgrade to unlock this block."
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:57
+msgid "Sync fields style"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:60
+msgid "Deactivate for individual styling of this block"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:67
+msgid "Required field"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:70
+msgid "Makes this field mandatory for form submission."
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:80
+#: static/packages/editor/components/general-field/controls.js:81
+msgid "Required indicator"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:84
+msgid "Display the required indicator for this field."
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:91
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:37
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:69
+#: static/scripts/form-integrations/integrations/mail/mailers/index.js:22
+msgid "Default"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:97
+#: static/scripts/form-integrations/integrations/mail/edit.js:50
+msgid "None"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:105
+#: static/packages/editor/components/general-field/controls.js:107
+msgid "Width"
+msgstr ""
+
+#: static/packages/editor/components/general-field/controls.js:159
+msgid "Field settings"
+msgstr ""
+
+#: static/packages/editor/components/general-field/field-id-control.js:30
+msgid "Customize the input's name/ID. Only alphanumeric, dash and underscore characters are allowed"
+msgstr ""
+
+#. translators: %s is the reserved attribute name causing an error
+#: static/packages/editor/components/general-field/field-id-control.js:45
+#, js-format
+msgid "The name/ID \"%s\" is a reserved word. Please use a different name."
+msgstr ""
+
+#: static/packages/editor/components/general-field/field-id-control.js:74
+#: static/packages/editor/components/general-field/field-id-control.js:95
+msgid "Name/ID"
+msgstr ""
+
+#: static/packages/editor/components/general-field/toolbar-required-button.js:10
+msgid "Required"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:69
+#: static/packages/editor/components/step-controls/index.js:81
+#: static/packages/editor/components/step-controls/index.js:109
+msgid "All steps"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:73
+msgid "Select step"
+msgstr ""
+
+#. translators: %d: step number
+#: static/packages/editor/components/step-controls/index.js:85
+#, js-format
+msgid "Currently editing step %d"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:89
+msgid "Currently editing all steps"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:96
+msgid "Edit mode"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:113
+msgid "Single step"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:142
+msgid "Previous step"
+msgstr ""
+
+#: static/packages/editor/components/step-controls/index.js:150
+msgid "Next step"
+msgstr ""
+
+#: static/packages/editor/hooks/use-form-wrapper.js:75
+msgid "Untitled"
+msgstr ""
+
+#. translators: date format. DD is the day of the month, MM the month, and YYYY the year (e.g., 12/31/2023).
+#: static/packages/utils/constants.js:36
+msgid "MM/DD/YYYY"
+msgstr ""
+
+#. translators: date format. DD is the day of the month, MM the month, and YYYY the year (e.g., 31/12/2023).
+#: static/packages/utils/constants.js:42
+msgid "DD/MM/YYYY"
+msgstr ""
+
+#. translators: date format. DD is the day of the month, MM the month, and YYYY the year (e.g., 2023-12-31).
+#: static/packages/utils/constants.js:48
+msgid "YYYY-MM-DD"
+msgstr ""
+
+#. translators: %1$d is the step number, %2$s is the custom label
+#: static/packages/utils/step-labels.js:16
+#, js-format
+msgid "Step %1$d – %2$s"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:29
+msgid "PRO"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:56
+msgid "Upgrade Now"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:89
+#: static/scripts/form-integrations/layout/stage/integration-item.js:32
+msgid "Upgrade"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:154
+msgid "Monthly"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:160
+msgid "Annual"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:161
+msgid "up to 54% off"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:166
+msgid "Cancel anytime. Billed monthly."
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:167
+msgid "Cancel anytime. Billed annually."
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:176
+#: static/packages/utils/upsell/index.js:183
+msgid "/mo"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:189
+msgid "Normally $8.99 / mo"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:199
+msgid "Features"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:200
+msgid "Free"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:201
+msgid "Premium"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:220
+msgid "And that's not all"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:223
+msgid "View full feature comparison"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:236
+msgid "Unlock premium features"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:237
+msgid "Upgrade to Premium. Unlock full productivity."
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:283
+msgid "7-Day Money-Back Guarantee"
+msgstr ""
+
+#: static/packages/utils/upsell/index.js:286
+msgid "Cancel Anytime"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/create-form-button.js:29
+msgid "Create Form"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/create-form-button.js:71
+msgid "Create form"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/create-form-button.js:72
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:163
+msgid "Create"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/create-form-button.js:74
+msgid "Enter form name"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/delete-spam-button.js:32
+msgid "Delete spam"
+msgstr ""
+
+#. translators: %s: The number of spam records that will be deleted.
+#: static/scripts/form-dashboard/components/delete-spam-button.js:36
+#, js-format
+msgid "Delete spam (%s)"
+msgstr ""
+
+#. translators: %s: The number of selected spam records.
+#: static/scripts/form-dashboard/components/delete-spam-button.js:66
+#, js-format
+msgid "Delete %s selected spam record?"
+msgid_plural "Delete %s selected spam records?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: The number of spam records matching the current filter.
+#: static/scripts/form-dashboard/components/delete-spam-button.js:77
+#, js-format
+msgid "Delete %s matching spam record?"
+msgid_plural "Delete %s matching spam records?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: The total number of spam records.
+#: static/scripts/form-dashboard/components/delete-spam-button.js:89
+#, js-format
+msgid "Delete %s spam record?"
+msgid_plural "Delete %s spam records?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/components/delete-spam-button.js:110
+msgid "Spam is already empty."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/delete-spam-button.js:125
+msgid "This action cannot be undone."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/empty-trash-button.js:46
+msgid "Trash is already empty."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/empty-trash-button.js:50
+msgid "Empty Trash"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/empty-trash-button.js:59
+msgid "Delete forever"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/empty-trash-button.js:64
+msgid "All records in trash will be deleted forever. This action cannot be undone."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/button.js:61
+msgid "Export"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/button.js:64
+msgid "Export spam"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/button.js:66
+msgid "Export trash"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/button.js:102
+msgid "Nothing to export."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/button.js:111
+msgid "Export records"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:141
+msgid "Preparing your export…"
+msgstr ""
+
+#. translators: %s: amount downloaded so far, in megabytes, e.g. 12.5
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:146
+#, js-format
+msgid "%s MB downloaded"
+msgstr ""
+
+#. translators: %d: percentage of records downloaded so far
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:155
+#, js-format
+msgid "%d%% downloaded"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:162
+#, js-format
+msgid "%d%% downloaded, almost done"
+msgstr ""
+
+#. translators: 1: percentage of records downloaded so far, 2: seconds left, a multiple of 5
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:169
+#, js-format
+msgid "%1$d%% downloaded, about %2$d seconds left"
+msgstr ""
+
+#. translators: 1: percentage of records downloaded so far, 2: minutes left
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:177
+#, js-format
+msgid "%1$d%% downloaded, about %2$d minute left"
+msgid_plural "%1$d%% downloaded, about %2$d minutes left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:236
+msgid "Your records were downloaded."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:282
+msgid "Export as CSV"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:290
+msgid "Download your form submission data as a CSV file."
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:305
+msgid "Downloading…"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/export-csv.js:306
+msgid "Download"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/export-submissions/progress-ring.js:20
+msgid "Download progress"
+msgstr ""
+
+#: static/scripts/form-dashboard/components/form-name-modal.js:100
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/index.js:148
+msgid "Save"
+msgstr ""
+
+#: static/scripts/form-dashboard/constants.js:47
+#: static/scripts/form-flows/constants.js:74
+#: static/scripts/form-flows/constants.js:99
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:26
+msgid "All"
+msgstr ""
+
+#: static/scripts/form-dashboard/constants.js:49
+#: static/scripts/form-flows/constants.js:76
+msgid "Published"
+msgstr ""
+
+#: static/scripts/form-dashboard/constants.js:51
+#: static/scripts/form-flows/constants.js:78
+msgid "Draft"
+msgstr ""
+
+#: static/scripts/form-dashboard/constants.js:53
+msgid "Pending review"
+msgstr ""
+
+#: static/scripts/form-dashboard/constants.js:55
+msgid "Scheduled"
+msgstr ""
+
+#: static/scripts/form-dashboard/constants.js:59
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:405
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:440
+#: static/scripts/form-flows/constants.js:84
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:303
+msgid "Trash"
+msgstr ""
+
+#. translators: 1: Records deleted once the current batch finishes. 2: Total records being deleted.
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:44
+#, js-format
+msgid "Deleting %1$s of %2$s…"
+msgstr ""
+
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:68
+msgid "Could not empty spam."
+msgstr ""
+
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:69
+msgid "Could not empty trash."
+msgstr ""
+
+#. translators: 1: Records deleted once the current batch finishes. 2: Total records being deleted.
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:99
+#, js-format
+msgid "Deleting %1$s of %2$s records… Keep this page open."
+msgstr ""
+
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:145
+msgid "Records deleted permanently."
+msgstr ""
+
+#. translators: %s: The number of records.
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:148
+#, js-format
+msgid "%s record deleted permanently."
+msgid_plural "%s records deleted permanently."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: The number of records deleted before the error.
+#: static/scripts/form-dashboard/hooks/use-empty-records.js:168
+#, js-format
+msgid "%s record was deleted, then an error stopped the rest."
+msgid_plural "%s records were deleted, then an error stopped the rest."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/form-action/header.js:22
+msgid "Save Action"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/data-table.js:70
+msgid "forms"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/data-table.js:71
+msgid "form"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/data-table.js:192
+msgid "No forms found"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/data-table.js:194
+#: static/scripts/form-flows/layout/flows/data-table.js:187
+#: static/scripts/form-flows/layout/runs/data-table.js:142
+msgid "Try adjusting your search or filters to find what you're looking for."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/data-table.js:207
+#: static/scripts/form-dashboard/layout/forms/data-table.js:209
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:397
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:216
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:218
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:456
+#: static/scripts/form-flows/layout/flows/data-table.js:200
+#: static/scripts/form-flows/layout/flows/data-table.js:202
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:295
+#: static/scripts/form-flows/layout/runs/data-table.js:155
+#: static/scripts/form-flows/layout/runs/data-table.js:157
+#: static/scripts/form-flows/layout/runs/use-run-actions.js:25
+msgid "Delete permanently"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/data-table.js:212
+msgid "This will permanently delete this form. This action cannot be undone."
+msgstr ""
+
+#. translators: %d: number of forms
+#: static/scripts/form-dashboard/layout/forms/data-table.js:218
+#, js-format
+msgid "This will permanently delete %d form. This action cannot be undone."
+msgid_plural "This will permanently delete %d forms. This action cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/forms/index.js:91
+msgid "Manage all your forms here"
+msgstr ""
+
+#. translators: %d: number of forms
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:96
+#, js-format
+msgid "%d form published."
+msgid_plural "%d forms published."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of forms
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:106
+#, js-format
+msgid "%d form set to draft."
+msgid_plural "%d forms set to draft."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of forms
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:156
+#, js-format
+msgid "Could not publish %d form."
+msgid_plural "Could not publish %d forms."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of forms
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:166
+#, js-format
+msgid "Could not set %d form to draft."
+msgid_plural "Could not set %d forms to draft."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:232
+msgid "Embed code copied to clipboard."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:237
+msgid "Failed to copy embed code. Please try again."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:256
+msgid "Short code copied to clipboard."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:261
+msgid "Failed to copy short code. Please try again."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:339
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:46
+#: static/scripts/form-dashboard/layout/page/navigation-tabs.js:37
+#: static/scripts/form-dashboard/layout/submissions/index.js:193
+#: static/scripts/form-editor/plugins/header-actions.js:59
+msgid "Submissions"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:347
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:311
+msgid "Edit"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:355
+msgid "Copy Embed"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:363
+msgid "Copy Shortcode"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:380
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:278
+msgid "Unpublish"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-actions.js:389
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:448
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:287
+msgid "Restore"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:37
+msgid "Form name"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:61
+msgid "Has submissions"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:65
+msgid "No submissions"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:75
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:200
+#: static/scripts/form-flows/layout/flows/use-flow-fields.js:88
+#: static/scripts/form-flows/layout/runs/use-run-fields.js:59
+msgid "Status"
+msgstr ""
+
+#. translators: 1: status name, 2: form count
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:84
+#, js-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/forms/use-form-fields.js:95
+#: static/scripts/form-flows/layout/flows/use-flow-fields.js:105
+#: static/scripts/form-flows/layout/runs/use-run-fields.js:78
+msgid "Last updated"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/actions.js:52
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:431
+msgid "Mark as unread"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/actions.js:57
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:421
+msgid "Mark as read"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/meta.js:73
+msgid "Date:"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/meta.js:77
+msgid "Form:"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/meta.js:91
+msgid "Source:"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/meta.js:103
+msgid "IP address:"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/meta.js:106
+msgid "Lookup IP address"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/record/meta.js:122
+msgid "Platform:"
+msgstr ""
+
+#. translators: %s: form name
+#: static/scripts/form-dashboard/layout/single-form-submissions/index.js:72
+#, js-format
+msgid "Viewing submissions for %s."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/single-form-submissions/index.js:75
+msgid "View submissions for this form."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:170
+msgid "Great! No spam so far."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:174
+msgid "Trash is empty"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:179
+msgid "No submissions yet."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:180
+msgid "Once a user submits data via the form, the record will appear here."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:187
+msgid "Create a new form"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:221
+msgid "This will permanently delete this submission. This action cannot be undone."
+msgstr ""
+
+#. translators: %d: number of submissions
+#: static/scripts/form-dashboard/layout/submissions/data-table.js:227
+#, js-format
+msgid "This will permanently delete %d submission. This action cannot be undone."
+msgid_plural "This will permanently delete %d submissions. This action cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/submissions/index.js:198
+msgid "Manage all submissions here."
+msgstr ""
+
+#. translators: %d: the number of records, %s: read status read/unread.
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:122
+#, js-format
+msgid "%d record marked as %s."
+msgid_plural "%d records marked as %s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:130
+msgid "unread"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:131
+msgid "read"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:159
+msgid "An error occurred."
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:161
+#, js-format
+msgid "An error occurred for %d record."
+msgid_plural "An error occurred for %d records."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:207
+msgid "Submission"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:208
+msgid "submissions"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:209
+msgid "submission"
+msgstr ""
+
+#. translators: 1: number of spam items. 2: item label (singular or plural).
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:327
+#, js-format
+msgid "%1$d %2$s mark as not spam."
+msgid_plural "%1$d %2$s mark as not spam."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of failed items. 2: item label (singular or plural).
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:338
+#, js-format
+msgid "Could not mark %1$d %2$s as not spam."
+msgid_plural "Could not mark  %1$d %2$s as not spam."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of spam items. 2: item label (singular or plural).
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:368
+#, js-format
+msgid "%1$d %2$s mark as spam."
+msgid_plural "%1$d %2$s mark as spam."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of failed items. 2: item label (singular or plural).
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:379
+#, js-format
+msgid "Could not mark %1$d %2$s as spam."
+msgid_plural "Could not mark  %1$d %2$s as spam."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:402
+msgid "View"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-actions.js:472
+msgid "Not Spam"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:47
+msgid "Folder"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:51
+#, js-format
+msgid "Inbox (%s)"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:58
+#, js-format
+msgid "Spam (%s)"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:65
+#, js-format
+msgid "Trash (%s)"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:81
+msgid "Author"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:88
+msgid "Unread form submission"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:92
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:101
+msgid "Anonymous"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:206
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:213
+msgid "Unread"
+msgstr ""
+
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:207
+#: static/scripts/form-dashboard/layout/submissions/use-submission-fields.js:214
+msgid "Read"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:9
+msgid "Afghanistan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:10
+msgid "Albania"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:11
+msgid "Algeria"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:12
+msgid "American Samoa"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:13
+msgid "Andorra"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:14
+msgid "Angola"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:15
+msgid "Anguilla"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:16
+msgid "Antigua and Barbuda"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:17
+msgid "Argentina"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:18
+msgid "Armenia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:19
+msgid "Aruba"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:20
+msgid "Australia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:21
+msgid "Austria"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:22
+msgid "Azerbaijan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:23
+msgid "Bahamas"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:24
+msgid "Bahrain"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:25
+msgid "Bangladesh"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:26
+msgid "Barbados"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:27
+msgid "Belarus"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:28
+msgid "Belgium"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:29
+msgid "Belize"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:30
+msgid "Benin"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:31
+msgid "Bermuda"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:32
+msgid "Bhutan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:33
+msgid "Bolivia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:34
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:35
+msgid "Botswana"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:36
+msgid "Brazil"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:37
+msgid "British Indian Ocean Territory"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:38
+msgid "British Virgin Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:39
+msgid "Brunei"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:40
+msgid "Bulgaria"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:41
+msgid "Burkina Faso"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:42
+msgid "Burundi"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:43
+msgid "Cambodia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:44
+msgid "Cameroon"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:45
+msgid "Canada"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:46
+msgid "Cape Verde"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:47
+msgid "Cayman Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:48
+msgid "Central African Republic"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:49
+msgid "Chad"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:50
+msgid "Chile"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:51
+msgid "China"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:52
+msgid "Christmas Island"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:53
+msgid "Cocos (Keeling) Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:54
+msgid "Colombia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:55
+msgid "Comoros"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:56
+msgid "Congo - Brazzaville"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:57
+msgid "Congo - Kinshasa"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:58
+msgid "Cook Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:59
+msgid "Costa Rica"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:60
+msgid "Croatia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:61
+msgid "Cuba"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:62
+msgid "Cyprus"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:63
+msgid "Czech Republic"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:64
+msgid "Côte d'Ivoire"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:65
+msgid "Denmark"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:66
+msgid "Djibouti"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:67
+msgid "Dominica"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:68
+msgid "Dominican Republic"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:69
+msgid "Ecuador"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:70
+msgid "Egypt"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:71
+msgid "El Salvador"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:72
+msgid "Equatorial Guinea"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:73
+msgid "Eritrea"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:74
+msgid "Estonia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:75
+msgid "Eswatini"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:76
+msgid "Ethiopia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:77
+msgid "Falkland Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:78
+msgid "Faroe Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:79
+msgid "Fiji"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:80
+msgid "Finland"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:81
+msgid "France"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:82
+msgid "French Guiana"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:83
+msgid "French Polynesia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:84
+msgid "Gabon"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:85
+msgid "Gambia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:86
+msgid "Georgia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:87
+msgid "Germany"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:88
+msgid "Ghana"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:89
+msgid "Gibraltar"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:90
+msgid "Greece"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:91
+msgid "Greenland"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:92
+msgid "Grenada"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:93
+msgid "Guadeloupe"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:94
+msgid "Guam"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:95
+msgid "Guatemala"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:96
+msgid "Guernsey"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:97
+msgid "Guinea"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:98
+msgid "Guinea-Bissau"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:99
+msgid "Guyana"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:100
+msgid "Haiti"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:101
+msgid "Honduras"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:102
+msgid "Hong Kong"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:103
+msgid "Hungary"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:104
+msgid "Iceland"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:105
+msgid "India"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:106
+msgid "Indonesia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:107
+msgid "Iran"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:108
+msgid "Iraq"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:109
+msgid "Ireland"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:110
+msgid "Isle of Man"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:111
+msgid "Israel"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:112
+msgid "Italy"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:113
+msgid "Jamaica"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:114
+msgid "Japan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:115
+msgid "Jersey"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:116
+msgid "Jordan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:117
+msgid "Kazakhstan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:118
+msgid "Kenya"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:119
+msgid "Kiribati"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:120
+msgid "Kosovo"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:121
+msgid "Kuwait"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:122
+msgid "Kyrgyzstan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:123
+msgid "Laos"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:124
+msgid "Latvia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:125
+msgid "Lebanon"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:126
+msgid "Lesotho"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:127
+msgid "Liberia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:128
+msgid "Libya"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:129
+msgid "Liechtenstein"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:130
+msgid "Lithuania"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:131
+msgid "Luxembourg"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:132
+msgid "Macao"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:133
+msgid "Madagascar"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:134
+msgid "Malawi"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:135
+msgid "Malaysia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:136
+msgid "Maldives"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:137
+msgid "Mali"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:138
+msgid "Malta"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:139
+msgid "Marshall Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:140
+msgid "Martinique"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:141
+msgid "Mauritania"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:142
+msgid "Mauritius"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:143
+msgid "Mayotte"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:144
+msgid "Mexico"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:145
+msgid "Micronesia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:146
+msgid "Moldova"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:147
+msgid "Monaco"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:148
+msgid "Mongolia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:149
+msgid "Montenegro"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:150
+msgid "Montserrat"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:151
+msgid "Morocco"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:152
+msgid "Mozambique"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:153
+msgid "Myanmar"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:154
+msgid "Namibia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:155
+msgid "Nauru"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:156
+msgid "Nepal"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:157
+msgid "Netherlands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:158
+msgid "New Caledonia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:159
+msgid "New Zealand"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:160
+msgid "Nicaragua"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:161
+msgid "Niger"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:162
+msgid "Nigeria"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:163
+msgid "Niue"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:164
+msgid "Norfolk Island"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:165
+msgid "North Korea"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:166
+msgid "North Macedonia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:167
+msgid "Northern Mariana Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:168
+msgid "Norway"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:169
+msgid "Oman"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:170
+msgid "Pakistan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:171
+msgid "Palau"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:172
+msgid "Palestine"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:173
+msgid "Panama"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:174
+msgid "Papua New Guinea"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:175
+msgid "Paraguay"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:176
+msgid "Peru"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:177
+msgid "Philippines"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:178
+msgid "Pitcairn Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:179
+msgid "Poland"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:180
+msgid "Portugal"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:181
+msgid "Puerto Rico"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:182
+msgid "Qatar"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:183
+msgid "Romania"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:184
+msgid "Russia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:185
+msgid "Rwanda"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:186
+msgid "Réunion"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:187
+msgid "Saint Barthélemy"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:188
+msgid "Saint Helena"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:189
+msgid "Saint Kitts and Nevis"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:190
+msgid "Saint Lucia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:191
+msgid "Saint Martin"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:192
+msgid "Saint Pierre and Miquelon"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:193
+msgid "Saint Vincent and the Grenadines"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:194
+msgid "Samoa"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:195
+msgid "San Marino"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:196
+msgid "Saudi Arabia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:197
+msgid "Senegal"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:198
+msgid "Serbia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:199
+msgid "Seychelles"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:200
+msgid "Sierra Leone"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:201
+msgid "Singapore"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:202
+msgid "Slovakia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:203
+msgid "Slovenia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:204
+msgid "Solomon Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:205
+msgid "Somalia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:206
+msgid "South Africa"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:207
+msgid "South Georgia and the South Sandwich Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:208
+msgid "South Korea"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:209
+msgid "Spain"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:210
+msgid "Sri Lanka"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:211
+msgid "Sudan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:212
+msgid "Suriname"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:213
+msgid "Svalbard and Jan Mayen"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:214
+msgid "Sweden"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:215
+msgid "Switzerland"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:216
+msgid "Syria"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:217
+msgid "São Tomé and Príncipe"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:218
+msgid "Taiwan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:219
+msgid "Tajikistan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:220
+msgid "Tanzania"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:221
+msgid "Thailand"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:222
+msgid "Timor-Leste"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:223
+msgid "Togo"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:224
+msgid "Tokelau"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:225
+msgid "Tonga"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:226
+msgid "Trinidad and Tobago"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:227
+msgid "Tunisia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:228
+msgid "Turkey"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:229
+msgid "Turkmenistan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:230
+msgid "Turks and Caicos Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:231
+msgid "Tuvalu"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:232
+msgid "U.S. Virgin Islands"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:233
+msgid "Uganda"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:234
+msgid "Ukraine"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:235
+msgid "United Arab Emirates"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:236
+msgid "United Kingdom"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:237
+msgid "United States"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:238
+msgid "Uruguay"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:239
+msgid "Uzbekistan"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:240
+msgid "Vanuatu"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:241
+msgid "Vatican City"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:242
+msgid "Venezuela"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:243
+msgid "Vietnam"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:244
+msgid "Wallis and Futuna"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:245
+msgid "Yemen"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:246
+msgid "Zambia"
+msgstr ""
+
+#: static/scripts/form-dashboard/utils/get-translated-country-names.js:247
+msgid "Zimbabwe"
+msgstr ""
+
+#. translators: %s: label for the code row (e.g. "Embed code", "Shortcode")
+#: static/scripts/form-editor/plugins/embed-code-panel.js:71
+#, js-format
+msgid "Copy %s"
+msgstr ""
+
+#: static/scripts/form-editor/plugins/embed-code-panel.js:93
+#: static/scripts/form-editor/plugins/embed-code-panel.js:101
+msgid "Copied!"
+msgstr ""
+
+#: static/scripts/form-editor/plugins/embed-code-panel.js:150
+msgid "Embed code"
+msgstr ""
+
+#: static/scripts/form-editor/plugins/embed-code-panel.js:151
+msgid "Shortcode"
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:81
+msgid "Please enter a name for this flow."
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:87
+msgid "Please select a trigger form for this flow."
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:124
+msgid "Enter flow name"
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:130
+msgid "Select a form"
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:138
+msgid "Run async"
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:142
+msgid "In async mode, the flow enters a queue and is scheduled for execution after the form is submitted."
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/create-flow-form.js:146
+msgid "In sync mode, the flow runs immediately after the form is submitted."
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/index.js:24
+#: static/scripts/form-flows/components/create-flow-button/index.js:72
+msgid "Create Flow"
+msgstr ""
+
+#: static/scripts/form-flows/components/create-flow-button/index.js:55
+msgid "Unable to create the flow. Please try again later."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/add-node-plus-button/index.js:20
+msgid "Insert node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/index.js:42
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/query-preview.js:27
+msgid "Always execute."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/index.js:118
+msgid "Edit conditions"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/query-preview.js:59
+msgid "Meets all conditions"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/query-preview.js:60
+msgid "Meets any conditions"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/condition-editor/query-preview.js:105
+msgid "null"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/flow-upsell-modal/index.js:9
+msgid "Build complex automations with delays, confirmation, and notifications."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/flow-upsell-modal/index.js:16
+msgid "Basic Nodes"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/flow-upsell-modal/index.js:25
+msgid "Delay Node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/flow-upsell-modal/index.js:32
+msgid "Confirmation Node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/flow-upsell-modal/index.js:39
+msgid "Jump Node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/flow-upsell-modal/index.js:46
+msgid "Slack Message Node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:43
+msgid "Notification"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:46
+msgid "Actions"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:49
+msgid "Integration"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-inserter/index.js:169
+msgid "Add node to flow"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-panel/index.js:76
+msgid "Node title"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-panel/index.js:83
+msgid "Enter the description for this node."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-panel/index.js:100
+msgid "This node has been suspended"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-panel/index.js:101
+msgid "Your previous node settings have been saved and will be automatically restored after you upgrade to the Premium plan."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-panel/index.js:115
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:39
+#: static/scripts/form-flows/fields/single-choice-field/index.js:68
+msgid "No options"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/components/node-panel/index.js:130
+msgid "Delete Node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/edges/jump/index.js:57
+#, js-format
+msgid "Jump to: %s"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/hooks/use-flow-tree-actions.js:160
+#, js-format
+msgid "Invalid node type: %s."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/index.js:152
+msgid "Looks like something's wrong..."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/controls.js:24
+msgid "Reason"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/controls.js:29
+msgid "Abort condition"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/controls.js:30
+msgid "Always abort."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/controls.js:38
+msgid "Terminate the entire flow"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/controls.js:39
+msgid "The Abort node stops only the current branch. Check this option to stop the entire flow."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/index.js:18
+msgid "Abort"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/abort/index.js:19
+msgid "Abort current flow or branch."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/approval/controls.js:29
+msgid "Approvers"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/approval/controls.js:41
+msgid "Multiple approvers"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/approval/controls.js:46
+msgid "Any approver may approve or reject it"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/approval/controls.js:50
+msgid "All approvers must approve it"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/approval/index.js:21
+msgid "Approval"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/approval/index.js:22
+msgid "Review and approve to proceed."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/branches-control/index.js:97
+msgid "Delete this branch"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/branches-control/index.js:117
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/branches-control/index.js:177
+msgid "Branch"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/branches-control/index.js:182
+msgid "Add Branch"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/controls.js:20
+msgid "Branch match mode"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/controls.js:25
+msgid "Branches are evaluated in order. Only the first matching branch runs, the others are skipped."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/controls.js:29
+msgid "All matching branches run. Continue only after every matching branch has finished."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/controls.js:35
+msgid "Match First"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/controls.js:36
+msgid "Match All"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/controls.js:40
+msgid "Branches"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/index.js:21
+msgid "Condition"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/condition/index.js:22
+msgid "Route the flow based on conditions."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:28
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:29
+msgid "To"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:41
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:42
+msgid "Cc"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:54
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:55
+msgid "Subject"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:66
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:67
+msgid "Message body"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:77
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:77
+#: static/scripts/form-integrations/integrations/mail/edit.js:93
+msgid "From Name"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:80
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:80
+msgid "Leave empty to use the sender's name"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:94
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:94
+msgid "Reply To"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:96
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/controls.js:96
+msgid "Leave empty to use the sender's address"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:110
+msgid "Redirect URL on success"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/controls-premium.js:115
+msgid "Redirect URL on failure"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/index.js:22
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/index.js:30
+msgid "Confirmation"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/index.js:23
+msgid "Sends confirmation email and click the confirmation link to continue the flow."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/confirmation/index.js:36
+msgid "URL"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:28
+msgid "Delay mode"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:33
+msgid "Specified date"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:36
+msgid "A period of time"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:54
+msgid "Days"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:61
+msgid "Hours"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:68
+msgid "Minutes"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:75
+msgid "Seconds"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/controls-premium.js:85
+msgid "Flow may not resume exactly at the scheduled time due to cron scheduling precision, actual execution may be delayed."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/index.js:18
+msgid "Delay"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/delay/index.js:19
+msgid "Pauses flow for a set time."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/end.js:16
+msgid "Finish"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/end.js:17
+msgid "Flow ends here."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/jump/controls-premium.js:37
+msgid "Target Node"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/jump/index.js:21
+msgid "Jump"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/jump/index.js:22
+msgid "Jump to a specific node."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/request/index.js:16
+msgid "API Request"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/request/index.js:17
+msgid "Calls an external API."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/index.js:18
+msgid "Send Email"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/send-email/index.js:19
+msgid "Send email notification."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:58
+msgid "Authentication method"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:64
+msgid "Bot token (OAuth)"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:68
+msgid "Incoming webhook"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:74
+msgid "Channel"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:83
+msgid "Webhook URL"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:86
+msgid "Paste your Slack Incoming Webhook URL here. Messages will be sent to the linked channel."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:95
+msgid "Learn more."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/controls-premium.js:99
+msgid "Remove"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/index.js:18
+#: static/scripts/form-integrations/integrations/slack/index.js:20
+msgid "Slack"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/slack/index.js:19
+msgid "Send slack notification."
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/controls.js:12
+msgid "Flow trigger event"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/controls.js:18
+msgid "After form submission"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/controls.js:19
+msgid "Before form submission"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/edit-form-button.js:14
+msgid "Edit form: "
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/edit-form-button.js:19
+msgid "Form: "
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/index.js:24
+msgid "Start"
+msgstr ""
+
+#: static/scripts/form-flows/components/flow-editor/nodes/start/index.js:25
+msgid "Flow begins here."
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:101
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:28
+msgid "Pending"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:103
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:30
+msgid "Running"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:105
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:32
+msgid "Retrying"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:107
+msgid "Waiting"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:109
+msgid "Waiting Tasks"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:113
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:36
+msgid "Failed"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:115
+msgid "Aborted"
+msgstr ""
+
+#: static/scripts/form-flows/constants.js:117
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:38
+msgid "Canceled"
+msgstr ""
+
+#: static/scripts/form-flows/fields/checkbox-field/index.js:17
+msgid "is checked"
+msgstr ""
+
+#: static/scripts/form-flows/fields/checkbox-field/index.js:18
+msgid "is not checked"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-range.js:16
+msgid "and"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:19
+msgid "Today"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:22
+msgid "This week"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:23
+msgid "Last week"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:24
+msgid "Next week"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:25
+msgid "This month"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:26
+msgid "Last month"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:27
+msgid "Next month"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:28
+msgid "This year"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:29
+msgid "Last year"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:30
+msgid "Next year"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/datetime-select.js:59
+msgid "Custom"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:19
+#: static/scripts/form-flows/fields/number-field/index.js:20
+msgid "equals"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:20
+#: static/scripts/form-flows/fields/number-field/index.js:21
+msgid "is not equal to"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:21
+msgid "later than"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:22
+msgid "earlier than"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:23
+msgid "later than or equal to"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:24
+msgid "earlier than or equal to"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:25
+#: static/scripts/form-flows/fields/number-field/index.js:26
+msgid "between"
+msgstr ""
+
+#: static/scripts/form-flows/fields/datetime-field/index.js:26
+#: static/scripts/form-flows/fields/number-field/index.js:27
+msgid "not between"
+msgstr ""
+
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:18
+#: static/scripts/form-flows/fields/single-choice-field/index.js:48
+#: static/scripts/form-flows/fields/text-field/index.js:18
+msgid "is"
+msgstr ""
+
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:19
+#: static/scripts/form-flows/fields/single-choice-field/index.js:49
+#: static/scripts/form-flows/fields/text-field/index.js:19
+msgid "is not"
+msgstr ""
+
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:20
+msgid "includes one of"
+msgstr ""
+
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:21
+msgid "doesn't include one of"
+msgstr ""
+
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:22
+msgid "includes"
+msgstr ""
+
+#: static/scripts/form-flows/fields/multiple-choice-field/index.js:56
+#: static/scripts/form-flows/fields/single-choice-field/index.js:100
+msgid "Unknown Option"
+msgstr ""
+
+#: static/scripts/form-flows/fields/number-field/index.js:22
+msgid "greater than"
+msgstr ""
+
+#: static/scripts/form-flows/fields/number-field/index.js:23
+msgid "less than"
+msgstr ""
+
+#: static/scripts/form-flows/fields/number-field/index.js:24
+msgid "greater than or equal to"
+msgstr ""
+
+#: static/scripts/form-flows/fields/number-field/index.js:25
+msgid "less than or equal to"
+msgstr ""
+
+#: static/scripts/form-flows/fields/number-field/index.js:51
+msgid "to"
+msgstr ""
+
+#: static/scripts/form-flows/fields/single-choice-field/index.js:50
+msgid "is one of"
+msgstr ""
+
+#: static/scripts/form-flows/fields/single-choice-field/index.js:51
+msgid "is not one of"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:86
+msgid "Save draft"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:102
+msgid "Save Changes"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:192
+msgid "Administrators"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:201
+msgid "System"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:272
+msgid "Form Fields"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:289
+msgid "Form Flows"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/flow-editor-page.js:302
+msgid "Edit your form flow."
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/index.js:66
+msgid "Permission denied."
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/index.js:68
+msgid "Not found."
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/index.js:70
+msgid "Something wrong."
+msgstr ""
+
+#: static/scripts/form-flows/layout/flow-editor/index.js:93
+msgid "You can't edit this flow."
+msgstr ""
+
+#: static/scripts/form-flows/layout/flows/data-table.js:71
+msgid "flows"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flows/data-table.js:72
+msgid "flow"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flows/data-table.js:185
+msgid "No flows found"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flows/data-table.js:205
+msgid "This will permanently delete this flow. This action cannot be undone."
+msgstr ""
+
+#. translators: %d: number of flows
+#: static/scripts/form-flows/layout/flows/data-table.js:211
+#, js-format
+msgid "This will permanently delete %d flow. This action cannot be undone."
+msgid_plural "This will permanently delete %d flows. This action cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-flows/layout/flows/index.js:86
+msgid "Manage all form flows here"
+msgstr ""
+
+#. translators: %d: number of flows
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:73
+#, js-format
+msgid "%d flow published."
+msgid_plural "%d flows published."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of flows
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:83
+#, js-format
+msgid "%d flow set to draft."
+msgid_plural "%d flows set to draft."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of flows
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:133
+#, js-format
+msgid "Could not publish %d flow."
+msgid_plural "Could not publish %d flows."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of flows
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:143
+#, js-format
+msgid "Could not set %d flow to draft."
+msgid_plural "Could not set %d flows to draft."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-flows/layout/flows/use-flow-actions.js:319
+msgid "View Runs"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flows/use-flow-fields.js:38
+msgid "Flow name"
+msgstr ""
+
+#: static/scripts/form-flows/layout/flows/use-flow-fields.js:47
+#: static/scripts/form-flows/layout/page/navigation-tabs.js:34
+#: static/scripts/form-flows/layout/runs/data-table.js:62
+#: static/scripts/form-flows/layout/runs/index.js:86
+msgid "Runs"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/data-table.js:63
+msgid "runs"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/data-table.js:64
+msgid "run"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/data-table.js:140
+msgid "No runs found"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/data-table.js:160
+msgid "This will permanently delete this run. This action cannot be undone."
+msgstr ""
+
+#. translators: %d: number of runs
+#: static/scripts/form-flows/layout/runs/data-table.js:166
+#, js-format
+msgid "This will permanently delete %d run. This action cannot be undone."
+msgid_plural "This will permanently delete %d runs. This action cannot be undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/index.js:43
+msgid "Timeline"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/index.js:47
+msgid "Tasks"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/index.js:51
+msgid "Logs"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/logs.js:60
+msgid "More details"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/logs.js:97
+msgid "No logs yet."
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/pagination.js:22
+msgid "Page"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/pagination.js:31
+msgid "Of"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/pagination.js:34
+msgid "Previous page"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/pagination.js:42
+msgid "Next page"
+msgstr ""
+
+#. translators: %d: task ID
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:63
+#, js-format
+msgid "Task #%d"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:77
+msgid "Attempts"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:83
+msgid "Next Attempt"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:93
+msgid "Last Updated"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:103
+msgid "Last Error"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/flow-run/tasks.js:132
+msgid "No tasks yet."
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/index.js:91
+msgid "Manage all flow runs here"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/use-run-fields.js:29
+msgid "Run name"
+msgstr ""
+
+#: static/scripts/form-flows/layout/runs/use-runs-data.js:83
+#, js-format
+msgid "Run #%d"
+msgstr ""
+
+#: static/scripts/form-flows/layout/single-runs/index.js:52
+msgid "Plover Flows"
+msgstr ""
+
+#. translators: %s: flow name
+#: static/scripts/form-flows/layout/single-runs/index.js:69
+#, js-format
+msgid "Viewing runs for %s."
+msgstr ""
+
+#: static/scripts/form-flows/layout/single-runs/index.js:72
+msgid "View runs for this flow."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:41
+#: static/scripts/form-integrations/integrations/slack/edit.js:262
+msgid "Please upgrade your plan to access the captcha settings"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:56
+msgid "Privacy-friendly bot protection without visual puzzles. Add your site in the <cloudflareAdminLink>Cloudflare Turnstile dashboard</cloudflareAdminLink> to get your Site Key and Secret Key."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:73
+msgid "Cloudflare Turnstile Site Key"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:78
+msgid "Cloudflare Turnstile Secret"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:79
+#: static/scripts/form-integrations/integrations/captcha/edit.js:112
+#: static/scripts/form-integrations/integrations/captcha/edit.js:145
+#: static/scripts/form-integrations/integrations/slack/edit.js:192
+msgid "Remove Secret"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:89
+msgid "Privacy-focused bot protection. Add your site in the <hCaptchaAdminLink>hCaptcha dashboard</hCaptchaAdminLink> to get your Site Key; copy the Secret Key when shown or generate a new one in Settings → Secrets."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:106
+msgid "hCaptcha Site Key"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:111
+msgid "hCaptcha Secret"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:120
+msgid "Google reCAPTCHA v2"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:122
+msgid "Protects your forms with the “I’m not a robot” challenge. Get your Site Key and Secret Key from the <recaptchaAdminLink>Google reCAPTCHA Admin Console</recaptchaAdminLink> after registering your domain."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:139
+msgid "reCaptcha v2 Site Key"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/edit.js:144
+msgid "reCaptcha v2 Secret"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/index.js:21
+msgid "Captcha"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/captcha/index.js:22
+msgid "Manage Third-Party captcha API Keys."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:27
+msgid "Mailer"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:28
+msgid "Choose how form emails are sent. Default uses WordPress mail. Other options require API or SMTP credentials."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:39
+msgid "SMTP Host"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:43
+msgid "Encryption"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:44
+msgid "For most servers TLS is the recommended option. If your SMTP provider offers both SSL and TLS options, we recommend using TLS."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:51
+msgid "SSL"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:52
+msgid "TLS"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:59
+msgid "SMTP port"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:68
+msgid "Authentication"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:78
+msgid "SMTP Username"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:84
+msgid "SMTP Password"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:94
+msgid "The name that emails are send from."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:101
+msgid "From Email"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/edit.js:102
+msgid "The emails that emails are send from."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/index.js:19
+msgid "Mail"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/index.js:20
+msgid "Send Form emails reliably."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/mailers/index.js:24
+msgid "Built-in wp_mail, no setup needed but unreliable email delivery."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/mailers/index.js:31
+msgid "SMTP"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/mail/mailers/index.js:33
+msgid "Send emails using any custom SMTP server."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:75
+msgid "Slack authorization successful."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:107
+msgid "Slack authorization failed."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:136
+msgid "Slack authorization has been revoked."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:143
+msgid "Failed to revoke authorization."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:160
+msgid "In the “OAuth and Permissions” section of your Slack app, add this URL as a redirect URL."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:167
+msgid "Required OAuth Scopes"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:169
+msgid "You need to add all of the following scopes in the “OAuth and Permissions” section of your Slack app. And reconnect Slack after authorization."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:181
+msgid "Client ID"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:182
+msgid "You can find the Client ID in the “Basic Information” section of your Slack app."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:191
+msgid "Client Secret"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:193
+msgid "You can find the Client Secret in the “Basic Information” section of your Slack app."
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:203
+msgid "Connect Status"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:211
+msgid "Authorized"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:212
+msgid "Unauthorized"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:226
+msgid "Reconnect Slack"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:227
+msgid "Connect Slack"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:239
+msgid "Revoke Authorization"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/edit.js:248
+msgid "Send a test message"
+msgstr ""
+
+#: static/scripts/form-integrations/integrations/slack/index.js:21
+msgid "Send slack notifications."
+msgstr ""
+
+#: static/scripts/form-integrations/layout/integration/index.js:54
+msgid "Save Settings"
+msgstr ""
+
+#: static/scripts/form-integrations/layout/stage/index.js:27
+msgid "Manage all Plover Form integrations in one place."
+msgstr ""
+
+#: static/scripts/form-integrations/layout/stage/integration-item.js:40
+msgid "Manage"
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:19
+msgid "Form submission"
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:22
+msgid "Submit without reloading"
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:23
+msgid "Submit the form using JavaScript without reloading the entire page."
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:38
+msgid "Collect IP address"
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:39
+msgid "Collect the IP addresses of form submitters."
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:54
+msgid "Anonymize IP address"
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:55
+msgid "Store anonymized IP addresses."
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:70
+msgid "Collect browser information"
+msgstr ""
+
+#: static/scripts/form-settings/layout/form-settings.js:72
+msgid "Collect the browser information of form submitters."
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:20
+msgid "The asynchronous task was executed successfully!"
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:32
+msgid "Timeout: The task was scheduled but failed to execute within the specified time. This usually means that the server has disabled loopback requests or that WP-Cron is not working properly."
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:42
+msgid "An error occurred: "
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:51
+msgid "Scheduling an asynchronous task..."
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:62
+msgid "The task has been scheduled and is awaiting asynchronous processing in the server (please wait)..."
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:74
+msgid "Async Test Failed: "
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:82
+msgid "Testing..."
+msgstr ""
+
+#: static/scripts/form-settings/layout/test-async.js:83
+msgid "Test async task"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/block.json
+#: static/blocks/field-captcha/block.json
+msgctxt "block title"
+msgid "Captcha"
+msgstr ""
+
+#: assets/js/blocks/field-captcha/block.json
+#: static/blocks/field-captcha/block.json
+msgctxt "block description"
+msgid "Protects your forms with captcha."
+msgstr ""
+
+#: assets/js/blocks/field-captcha/block.json
+#: assets/js/blocks/hcaptcha/block.json
+#: assets/js/blocks/legacy-captcha-input/block.json
+#: assets/js/blocks/recaptcha/block.json
+#: assets/js/blocks/turnstile/block.json
+#: static/blocks/field-captcha/block.json
+#: static/blocks/hcaptcha/block.json
+#: static/blocks/legacy-captcha-input/block.json
+#: static/blocks/recaptcha/block.json
+#: static/blocks/turnstile/block.json
+msgctxt "block keyword"
+msgid "captcha"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/block.json
+#: static/blocks/field-checkbox/block.json
+msgctxt "block title"
+msgid "Checkbox"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/block.json
+#: static/blocks/field-checkbox/block.json
+msgctxt "block description"
+msgid "Confirm or select information with a single checkbox."
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/block.json
+#: assets/js/blocks/field-email/block.json
+#: assets/js/blocks/field-hidden/block.json
+#: assets/js/blocks/field-multiple-choice/block.json
+#: assets/js/blocks/field-name/block.json
+#: assets/js/blocks/field-number/block.json
+#: assets/js/blocks/field-single-choice/block.json
+#: assets/js/blocks/field-text/block.json
+#: assets/js/blocks/field-textarea/block.json
+#: assets/js/blocks/field-url/block.json
+#: static/blocks/field-checkbox/block.json
+#: static/blocks/field-email/block.json
+#: static/blocks/field-hidden/block.json
+#: static/blocks/field-multiple-choice/block.json
+#: static/blocks/field-name/block.json
+#: static/blocks/field-number/block.json
+#: static/blocks/field-single-choice/block.json
+#: static/blocks/field-text/block.json
+#: static/blocks/field-textarea/block.json
+#: static/blocks/field-url/block.json
+msgctxt "block keyword"
+msgid "field"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/block.json
+#: assets/js/blocks/field-multiple-choice/block.json
+#: static/blocks/field-checkbox/block.json
+#: static/blocks/field-multiple-choice/block.json
+msgctxt "block keyword"
+msgid "checkbox"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/block.json
+#: static/blocks/field-checkbox/block.json
+msgctxt "block keyword"
+msgid "confirm"
+msgstr ""
+
+#: assets/js/blocks/field-checkbox/block.json
+#: static/blocks/field-checkbox/block.json
+msgctxt "block keyword"
+msgid "accept"
+msgstr ""
+
+#: assets/js/blocks/field-email/block.json
+#: static/blocks/field-email/block.json
+msgctxt "block title"
+msgid "Email field"
+msgstr ""
+
+#: assets/js/blocks/field-email/block.json
+#: static/blocks/field-email/block.json
+msgctxt "block description"
+msgid "Collect the site visitor’s email."
+msgstr ""
+
+#: assets/js/blocks/field-email/block.json
+#: assets/js/blocks/form/block.json
+#: static/blocks/field-email/block.json
+#: static/blocks/form/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: assets/js/blocks/field-hidden/block.json
+#: static/blocks/field-hidden/block.json
+msgctxt "block title"
+msgid "Hidden field"
+msgstr ""
+
+#: assets/js/blocks/field-hidden/block.json
+#: static/blocks/field-hidden/block.json
+msgctxt "block description"
+msgid "Invisible to site visitors. Allows you to store extra values with each form submission."
+msgstr ""
+
+#: assets/js/blocks/field-hidden/block.json
+#: static/blocks/field-hidden/block.json
+msgctxt "block keyword"
+msgid "hidden"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/block.json
+#: static/blocks/field-multiple-choice/block.json
+msgctxt "block title"
+msgid "Multiple choice (checkbox)"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/block.json
+#: static/blocks/field-multiple-choice/block.json
+msgctxt "block description"
+msgid "Provide a set of options and let user select multiple."
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/block.json
+#: assets/js/blocks/field-select/block.json
+#: assets/js/blocks/field-single-choice/block.json
+#: static/blocks/field-multiple-choice/block.json
+#: static/blocks/field-select/block.json
+#: static/blocks/field-single-choice/block.json
+msgctxt "block keyword"
+msgid "choose"
+msgstr ""
+
+#: assets/js/blocks/field-multiple-choice/block.json
+#: static/blocks/field-multiple-choice/block.json
+msgctxt "block keyword"
+msgid "multiple"
+msgstr ""
+
+#: assets/js/blocks/field-name/block.json
+#: static/blocks/field-name/block.json
+msgctxt "block title"
+msgid "Name field"
+msgstr ""
+
+#: assets/js/blocks/field-name/block.json
+#: static/blocks/field-name/block.json
+msgctxt "block description"
+msgid "Collect the site visitor’s name."
+msgstr ""
+
+#: assets/js/blocks/field-name/block.json
+#: static/blocks/field-name/block.json
+msgctxt "block keyword"
+msgid "name"
+msgstr ""
+
+#: assets/js/blocks/field-number/block.json
+#: static/blocks/field-number/block.json
+msgctxt "block title"
+msgid "Number field"
+msgstr ""
+
+#: assets/js/blocks/field-number/block.json
+#: static/blocks/field-number/block.json
+msgctxt "block keyword"
+msgid "number"
+msgstr ""
+
+#: assets/js/blocks/field-select/block.json
+#: static/blocks/field-select/block.json
+msgctxt "block title"
+msgid "Select field"
+msgstr ""
+
+#: assets/js/blocks/field-select/block.json
+#: static/blocks/field-select/block.json
+msgctxt "block description"
+msgid "A dropdown list for selecting a single option."
+msgstr ""
+
+#: assets/js/blocks/field-select/block.json
+#: static/blocks/field-select/block.json
+msgctxt "block keyword"
+msgid "select"
+msgstr ""
+
+#: assets/js/blocks/field-select/block.json
+#: static/blocks/field-select/block.json
+msgctxt "block keyword"
+msgid "dropdown"
+msgstr ""
+
+#: assets/js/blocks/field-single-choice/block.json
+#: static/blocks/field-single-choice/block.json
+msgctxt "block title"
+msgid "Single choice (radio)"
+msgstr ""
+
+#: assets/js/blocks/field-single-choice/block.json
+#: static/blocks/field-single-choice/block.json
+msgctxt "block description"
+msgid "Provide a set of options and let user select only one of theme."
+msgstr ""
+
+#: assets/js/blocks/field-single-choice/block.json
+#: static/blocks/field-single-choice/block.json
+msgctxt "block keyword"
+msgid "radio"
+msgstr ""
+
+#: assets/js/blocks/field-single-choice/block.json
+#: static/blocks/field-single-choice/block.json
+msgctxt "block keyword"
+msgid "single"
+msgstr ""
+
+#: assets/js/blocks/field-text/block.json
+#: static/blocks/field-text/block.json
+msgctxt "block title"
+msgid "Text input field"
+msgstr ""
+
+#: assets/js/blocks/field-text/block.json
+#: assets/js/blocks/field-textarea/block.json
+#: static/blocks/field-text/block.json
+#: static/blocks/field-textarea/block.json
+msgctxt "block keyword"
+msgid "text"
+msgstr ""
+
+#: assets/js/blocks/field-text/block.json
+#: assets/js/blocks/field-textarea/block.json
+#: assets/js/blocks/input/block.json
+#: static/blocks/field-text/block.json
+#: static/blocks/field-textarea/block.json
+#: static/blocks/input/block.json
+msgctxt "block keyword"
+msgid "input"
+msgstr ""
+
+#: assets/js/blocks/field-textarea/block.json
+#: static/blocks/field-textarea/block.json
+msgctxt "block title"
+msgid "Multi-line text field"
+msgstr ""
+
+#: assets/js/blocks/field-textarea/block.json
+#: static/blocks/field-textarea/block.json
+msgctxt "block keyword"
+msgid "Multi-line"
+msgstr ""
+
+#: assets/js/blocks/field-url/block.json
+#: static/blocks/field-url/block.json
+msgctxt "block title"
+msgid "URL field"
+msgstr ""
+
+#: assets/js/blocks/field-url/block.json
+#: static/blocks/field-url/block.json
+msgctxt "block description"
+msgid "Collect a URL from your site visitors."
+msgstr ""
+
+#: assets/js/blocks/field-url/block.json
+#: static/blocks/field-url/block.json
+msgctxt "block keyword"
+msgid "website"
+msgstr ""
+
+#: assets/js/blocks/field-url/block.json
+#: static/blocks/field-url/block.json
+msgctxt "block keyword"
+msgid "link"
+msgstr ""
+
+#: assets/js/blocks/field-url/block.json
+#: static/blocks/field-url/block.json
+msgctxt "block keyword"
+msgid "url"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/block.json
+#: static/blocks/form-progress-indicator/block.json
+msgctxt "block title"
+msgid "Multi-step progress indicator"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/block.json
+#: static/blocks/form-progress-indicator/block.json
+msgctxt "block description"
+msgid "Show a visual indicator of progress through multi-step forms."
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/block.json
+#: static/blocks/form-progress-indicator/block.json
+msgctxt "block keyword"
+msgid "progress"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/block.json
+#: assets/js/blocks/form-step/block.json
+#: static/blocks/form-progress-indicator/block.json
+#: static/blocks/form-step/block.json
+msgctxt "block keyword"
+msgid "step"
+msgstr ""
+
+#: assets/js/blocks/form-progress-indicator/block.json
+#: assets/js/blocks/form-step-navigation/block.json
+#: assets/js/blocks/form-step/block.json
+#: assets/js/blocks/form-steps/block.json
+#: assets/js/blocks/form/block.json
+#: assets/js/blocks/input/block.json
+#: assets/js/blocks/label/block.json
+#: assets/js/blocks/option/block.json
+#: static/blocks/form-progress-indicator/block.json
+#: static/blocks/form-step-navigation/block.json
+#: static/blocks/form-step/block.json
+#: static/blocks/form-steps/block.json
+#: static/blocks/form/block.json
+#: static/blocks/input/block.json
+#: static/blocks/label/block.json
+#: static/blocks/option/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/block.json
+#: static/blocks/form-step-navigation/block.json
+msgctxt "block title"
+msgid "Multi-step navigation"
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/block.json
+#: static/blocks/form-step-navigation/block.json
+msgctxt "block description"
+msgid "Responsible for the navigation between steps."
+msgstr ""
+
+#: assets/js/blocks/form-step-navigation/block.json
+#: static/blocks/form-step-navigation/block.json
+msgctxt "block keyword"
+msgid "step navigation"
+msgstr ""
+
+#: assets/js/blocks/form-step/block.json
+#: static/blocks/form-step/block.json
+msgctxt "block title"
+msgid "Form Step"
+msgstr ""
+
+#: assets/js/blocks/form-step/block.json
+#: static/blocks/form-step/block.json
+msgctxt "block description"
+msgid "A single step in a multi-step form."
+msgstr ""
+
+#: assets/js/blocks/form-steps/block.json
+#: static/blocks/form-steps/block.json
+msgctxt "block title"
+msgid "Form Steps"
+msgstr ""
+
+#: assets/js/blocks/form-steps/block.json
+#: static/blocks/form-steps/block.json
+msgctxt "block description"
+msgid "Used to organize multiple form steps."
+msgstr ""
+
+#: assets/js/blocks/form-steps/block.json
+#: static/blocks/form-steps/block.json
+msgctxt "block keyword"
+msgid "steps"
+msgstr ""
+
+#: assets/js/blocks/form/block.json
+#: static/blocks/form/block.json
+msgctxt "block title"
+msgid "Plover Form Builder"
+msgstr ""
+
+#: assets/js/blocks/form/block.json
+#: static/blocks/form/block.json
+msgctxt "block description"
+msgid "A customizable form block to easily collect user submissions."
+msgstr ""
+
+#: assets/js/blocks/form/block.json
+#: static/blocks/form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: assets/js/blocks/form/block.json
+#: static/blocks/form/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr ""
+
+#: assets/js/blocks/form/block.json
+#: static/blocks/form/block.json
+msgctxt "block keyword"
+msgid "feedback"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/block.json
+#: static/blocks/hcaptcha/block.json
+msgctxt "block title"
+msgid "hCaptcha"
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/block.json
+#: static/blocks/hcaptcha/block.json
+msgctxt "block description"
+msgid "Privacy-focused bot protection."
+msgstr ""
+
+#: assets/js/blocks/hcaptcha/block.json
+#: assets/js/blocks/recaptcha/block.json
+#: static/blocks/hcaptcha/block.json
+#: static/blocks/recaptcha/block.json
+msgctxt "block keyword"
+msgid "reCaptcha"
+msgstr ""
+
+#: assets/js/blocks/input/block.json
+#: static/blocks/input/block.json
+msgctxt "block title"
+msgid "Input"
+msgstr ""
+
+#: assets/js/blocks/input/block.json
+#: static/blocks/input/block.json
+msgctxt "block description"
+msgid "An input for form fields."
+msgstr ""
+
+#: assets/js/blocks/label/block.json
+#: static/blocks/label/block.json
+msgctxt "block title"
+msgid "Label"
+msgstr ""
+
+#: assets/js/blocks/label/block.json
+#: static/blocks/label/block.json
+msgctxt "block description"
+msgid "Field label"
+msgstr ""
+
+#: assets/js/blocks/label/block.json
+#: static/blocks/label/block.json
+msgctxt "block keyword"
+msgid "label"
+msgstr ""
+
+#: assets/js/blocks/legacy-captcha-input/block.json
+#: static/blocks/legacy-captcha-input/block.json
+msgctxt "block title"
+msgid "Legacy Captcha Input"
+msgstr ""
+
+#: assets/js/blocks/legacy-captcha-input/block.json
+#: static/blocks/legacy-captcha-input/block.json
+msgctxt "block description"
+msgid "Protects your forms with image or calculation captcha."
+msgstr ""
+
+#: assets/js/blocks/option/block.json
+#: static/blocks/option/block.json
+msgctxt "block title"
+msgid "Option"
+msgstr ""
+
+#: assets/js/blocks/option/block.json
+#: static/blocks/option/block.json
+msgctxt "block description"
+msgid "An option for a form choice field."
+msgstr ""
+
+#: assets/js/blocks/option/block.json
+#: static/blocks/option/block.json
+msgctxt "block keyword"
+msgid "option"
+msgstr ""
+
+#: assets/js/blocks/options/block.json
+#: static/blocks/options/block.json
+msgctxt "block title"
+msgid "Options"
+msgstr ""
+
+#: assets/js/blocks/options/block.json
+#: static/blocks/options/block.json
+msgctxt "block description"
+msgid "A collection of option blocks"
+msgstr ""
+
+#: assets/js/blocks/recaptcha/block.json
+#: static/blocks/recaptcha/block.json
+msgctxt "block title"
+msgid "reCAPTCHA"
+msgstr ""
+
+#: assets/js/blocks/recaptcha/block.json
+#: static/blocks/recaptcha/block.json
+msgctxt "block description"
+msgid "Protects your forms with the “I’m not a robot” challenge."
+msgstr ""
+
+#: assets/js/blocks/recaptcha/block.json
+#: static/blocks/recaptcha/block.json
+msgctxt "block keyword"
+msgid "google"
+msgstr ""
+
+#: assets/js/blocks/turnstile/block.json
+#: static/blocks/turnstile/block.json
+msgctxt "block title"
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: assets/js/blocks/turnstile/block.json
+#: static/blocks/turnstile/block.json
+msgctxt "block description"
+msgid "Privacy-friendly bot protection without visual puzzles."
+msgstr ""
+
+#: assets/js/blocks/turnstile/block.json
+#: static/blocks/turnstile/block.json
+msgctxt "block keyword"
+msgid "cloudflare"
+msgstr ""
+
+#: assets/js/blocks/turnstile/block.json
+#: static/blocks/turnstile/block.json
+msgctxt "block keyword"
+msgid "turnstile"
+msgstr ""

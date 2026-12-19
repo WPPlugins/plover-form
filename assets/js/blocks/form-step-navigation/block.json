@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/step-navigation",
+  "title": "Multi-step navigation",
+  "category": "plover-form-blocks",
+  "description": "Responsible for the navigation between steps.",
+  "keywords": [
+    "form",
+    "step navigation"
+  ],
+  "textdomain": "plover-form",
+  "ancestor": [
+    "plover-form/form"
+  ],
+  "attributes": {},
+  "supports": {
+    "interactivity": true,
+    "html": false,
+    "reusable": false,
+    "spacing": {
+      "margin": true
+    },
+    "layout": {
+      "allowSwitching": false,
+      "allowInheriting": false,
+      "default": {
+        "type": "flex",
+        "justifyContent": "right"
+      }
+    }
+  },
+  "usesContext": [
+    "plover-form/form"
+  ],
+  "viewScriptModule": "file:./view.js",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.min.css",
+  "style": "file:./style-index.min.css"
+}

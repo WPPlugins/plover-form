@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-select",
+  "title": "Select field",
+  "category": "plover-form-blocks",
+  "description": "A dropdown list for selecting a single option.",
+  "keywords": [
+    "select",
+    "choose",
+    "dropdown"
+  ],
+  "allowedBlocks": [
+    "plover-form/label",
+    "plover-form/input"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js"
+}

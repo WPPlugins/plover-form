@@ -1,0 +1,68 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/label",
+  "title": "Label",
+  "category": "plover-form-blocks",
+  "description": "Field label",
+  "keywords": [
+    "form",
+    "label"
+  ],
+  "textdomain": "plover-form",
+  "parent": [
+    "plover-form/field-text",
+    "plover-form/field-name",
+    "plover-form/field-email",
+    "plover-form/field-number",
+    "plover-form/field-textarea"
+  ],
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "requiredText": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "reusable": false,
+    "html": false,
+    "color": {
+      "text": true,
+      "background": false,
+      "gradients": false
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalFontStyle": true,
+      "__experimentalTextTransform": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalDefaultControls": {
+        "fontSize": true
+      }
+    },
+    "blockVisibility": true
+  },
+  "usesContext": [
+    "plover-form/field",
+    "plover-form/form-class-name",
+    "plover-form/field-required",
+    "plover-form/field-required-indicator",
+    "plover-form/field-date-format",
+    "plover-form/field-synced"
+  ],
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.min.css",
+  "style": "file:./style-index.min.css"
+}

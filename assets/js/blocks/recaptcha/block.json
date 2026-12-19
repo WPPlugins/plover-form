@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/recaptcha",
+  "title": "reCAPTCHA",
+  "category": "plover-form-blocks",
+  "description": "Protects your forms with the “I’m not a robot” challenge.",
+  "keywords": [
+    "captcha",
+    "google",
+    "reCaptcha"
+  ],
+  "multiple": false,
+  "textdomain": "plover-form",
+  "parent": [
+    "plover-form/field-captcha"
+  ],
+  "attributes": {
+    "theme": {
+      "type": "string",
+      "default": "light"
+    }
+  },
+  "supports": {
+    "interactivity": true,
+    "reusable": false,
+    "html": false
+  },
+  "usesContext": [
+    "plover-form/field"
+  ],
+  "editorScript": [
+    "file:./index.js",
+    "file:./index__premium_only.js"
+  ],
+  "viewScriptModule": "file:./view__premium_only.js"
+}

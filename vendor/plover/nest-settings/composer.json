@@ -1,0 +1,29 @@
+{
+    "name": "plover/nest-settings",
+    "type": "library",
+    "keywords": [
+        "wordpress",
+        "plover",
+        "nest",
+        "settings"
+    ],
+    "homepage": "https://wpplover.com/",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Plover\\Nest\\Settings\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "WP Plover",
+            "email": "team@wpplover.com"
+        }
+    ],
+    "require": {
+        "plover/nest": "^1.1",
+        "plover/nest-router": "^1.0",
+        "plover/toolkit": "^1.0",
+        "plover/nest-config": "^1.0"
+    }
+}

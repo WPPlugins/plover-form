@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-text",
+  "title": "Text input field",
+  "category": "plover-form-blocks",
+  "description": "",
+  "keywords": [
+    "field",
+    "text",
+    "input"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js"
+}

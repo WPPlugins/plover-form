@@ -1,0 +1,86 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/legacy-captcha-input",
+  "title": "Legacy Captcha Input",
+  "category": "plover-form-blocks",
+  "description": "Protects your forms with image or calculation captcha.",
+  "keywords": [
+    "captcha"
+  ],
+  "multiple": false,
+  "textdomain": "plover-form",
+  "parent": [
+    "plover-form/field-captcha"
+  ],
+  "attributes": {
+    "mode": {
+      "type": "string",
+      "enum": [
+        "string",
+        "math"
+      ],
+      "default": "string"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "interactivity": true,
+    "reusable": false,
+    "html": false,
+    "layout": {
+      "allowSwitching": false,
+      "allowEditing": false,
+      "default": {
+        "type": "flex",
+        "alignItems": "center",
+        "flexWrap": "nowrap"
+      }
+    },
+    "spacing": {
+      "padding": false,
+      "margin": false,
+      "blockGap": true
+    },
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": false
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true,
+      "__experimentalDefaultControls": {
+        "color": true,
+        "radius": true,
+        "style": true,
+        "width": true
+      }
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalFontStyle": true,
+      "__experimentalTextTransform": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalDefaultControls": {
+        "fontSize": true
+      }
+    }
+  },
+  "usesContext": [
+    "plover-form/field",
+    "plover-form/field-synced"
+  ],
+  "editorScript": "file:./index.js",
+  "viewScriptModule": "file:./view.js",
+  "style": "file:./style-index.min.css"
+}

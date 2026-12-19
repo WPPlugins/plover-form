@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-checkbox",
+  "title": "Checkbox",
+  "category": "plover-form-blocks",
+  "description": "Confirm or select information with a single checkbox.",
+  "keywords": [
+    "field",
+    "checkbox",
+    "confirm",
+    "accept"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.min.css"
+}

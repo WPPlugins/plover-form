@@ -1,0 +1,200 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "7597bfa306441d278ed429b1c0968c0b",
+    "packages": [
+        {
+            "name": "plover/nest",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wp-plover/plover-nest.git",
+                "reference": "699c34b231b0bbe9e8dd3ce00671c410c3db4a55"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wp-plover/plover-nest/zipball/699c34b231b0bbe9e8dd3ce00671c410c3db4a55",
+                "reference": "699c34b231b0bbe9e8dd3ce00671c410c3db4a55",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2.5"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Plover\\Nest\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "WP Plover",
+                    "email": "team@wpplover.com"
+                }
+            ],
+            "homepage": "https://wpplover.com/",
+            "keywords": [
+                "container",
+                "dependency injection",
+                "service provider"
+            ],
+            "support": {
+                "issues": "https://github.com/wp-plover/plover-nest/issues",
+                "source": "https://github.com/wp-plover/plover-nest/tree/v1.1.0"
+            },
+            "time": "2026-04-05T08:02:16+00:00"
+        },
+        {
+            "name": "plover/nest-config",
+            "version": "v1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wp-plover/plover-nest-config.git",
+                "reference": "3464ae4f75f0d6c120f81be01720ec4274baecfc"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wp-plover/plover-nest-config/zipball/3464ae4f75f0d6c120f81be01720ec4274baecfc",
+                "reference": "3464ae4f75f0d6c120f81be01720ec4274baecfc",
+                "shasum": ""
+            },
+            "require": {
+                "plover/nest": "^1.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Plover\\Nest\\Config\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "WP Plover",
+                    "email": "team@wpplover.com"
+                }
+            ],
+            "homepage": "https://wpplover.com/",
+            "keywords": [
+                "config",
+                "nest",
+                "plover",
+                "wordpress"
+            ],
+            "support": {
+                "issues": "https://github.com/wp-plover/plover-nest-config/issues",
+                "source": "https://github.com/wp-plover/plover-nest-config/tree/v1.0.2"
+            },
+            "time": "2026-04-14T14:23:59+00:00"
+        },
+        {
+            "name": "plover/nest-router",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wp-plover/plover-nest-router.git",
+                "reference": "b918c321bc62b859dc67c911d84c36bda2fab89f"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wp-plover/plover-nest-router/zipball/b918c321bc62b859dc67c911d84c36bda2fab89f",
+                "reference": "b918c321bc62b859dc67c911d84c36bda2fab89f",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2.5"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Plover\\Nest\\Router\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "WP Plover",
+                    "email": "team@wpplover.com"
+                }
+            ],
+            "homepage": "https://wpplover.com/",
+            "keywords": [
+                "nest",
+                "plover",
+                "router",
+                "wordpress"
+            ],
+            "support": {
+                "issues": "https://github.com/wp-plover/plover-nest-router/issues",
+                "source": "https://github.com/wp-plover/plover-nest-router/tree/v1.0.0"
+            },
+            "time": "2026-07-01T08:37:49+00:00"
+        },
+        {
+            "name": "plover/toolkit",
+            "version": "v1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/wp-plover/wp-toolkit.git",
+                "reference": "33c4aa4eb34052fc26b5daa44240f7b34c532334"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wp-plover/wp-toolkit/zipball/33c4aa4eb34052fc26b5daa44240f7b34c532334",
+                "reference": "33c4aa4eb34052fc26b5daa44240f7b34c532334",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2.5"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Plover\\Toolkit\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "WP Plover",
+                    "email": "team@wpplover.com"
+                }
+            ],
+            "homepage": "https://wpplover.com/",
+            "keywords": [
+                "toolkit",
+                "wordpress"
+            ],
+            "support": {
+                "issues": "https://github.com/wp-plover/wp-toolkit/issues",
+                "source": "https://github.com/wp-plover/wp-toolkit/tree/v1.0.2"
+            },
+            "time": "2026-04-07T08:22:46+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-number",
+  "title": "Number field",
+  "category": "plover-form-blocks",
+  "description": "",
+  "keywords": [
+    "field",
+    "number"
+  ],
+  "attributes": {
+    "min": {
+      "type": "number"
+    },
+    "max": {
+      "type": "number"
+    },
+    "step": {
+      "type": "number"
+    }
+  },
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js"
+}

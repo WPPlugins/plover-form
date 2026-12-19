@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('plover-form-editor', 'plover-form-utils', 'react-jsx-runtime', 'wp-block-editor', 'wp-components', 'wp-element', 'wp-i18n'), 'version' => '231398c645077be79c67');

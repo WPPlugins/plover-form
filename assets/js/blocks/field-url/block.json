@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-url",
+  "title": "URL field",
+  "category": "plover-form-blocks",
+  "description": "Collect a URL from your site visitors.",
+  "keywords": [
+    "field",
+    "website",
+    "link",
+    "url"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js"
+}

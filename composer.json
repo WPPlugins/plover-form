@@ -1,0 +1,61 @@
+{
+  "name": "wp-plover/plover-form",
+  "autoload": {
+    "psr-4": {
+      "Plover\\Form\\": "src/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  },
+  "authors": [],
+  "extra": {
+    "strauss": {
+      "namespace_prefix": "Plover\\Form\\",
+      "target_directory": "vendor",
+      "include_root_autoload": true,
+      "delete_vendor_packages": true,
+      "exclude_from_prefix": {
+        "packages": [
+          "freemius/wordpress-sdk"
+        ]
+      },
+      "namespace_replacement_patterns": {
+        "/^Plover\\\\Nest(\\\\|$)/": "Plover\\Form\\Nest$1",
+        "/^Plover\\\\Toolkit(\\\\|$)/": "Plover\\Form\\Toolkit$1"
+      }
+    }
+  },
+  "scripts": {
+    "prod": [
+      "composer install --no-dev --optimize-autoloader --classmap-authoritative --no-interaction"
+    ],
+    "scope": [
+      "sh -c 'test -f ./strauss.phar || curl -sSL -o strauss.phar https://github.com/BrianHenryIE/strauss/releases/download/0.32.0/strauss.phar'",
+      "@php strauss.phar",
+      "@composer dump-autoload --no-interaction"
+    ],
+    "post-install-cmd": [
+      "@scope"
+    ],
+    "post-update-cmd": [
+      "@scope"
+    ],
+    "post-autoload-dump": [
+      "@php strauss.phar include-autoloader"
+    ]
+  },
+  "require": {
+    "plover/nest": "^1.1",
+    "plover/nest-assets": "^1.0",
+    "plover/nest-config": "^1.0",
+    "plover/toolkit": "^1.0",
+    "plover/nest-cache": "^1.0",
+    "ext-json": "*",
+    "plover/nest-settings": "^1.0",
+    "plover/nest-router": "^1.0",
+    "plover/nest-menu-badges": "dev-main",
+    "ext-libxml": "*",
+    "freemius/wordpress-sdk": "^2.13"
+  }
+}

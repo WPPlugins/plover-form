@@ -1,0 +1,116 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/form",
+  "title": "Plover Form Builder",
+  "category": "plover-form-blocks",
+  "description": "A customizable form block to easily collect user submissions.",
+  "keywords": [
+    "contact",
+    "form",
+    "subscribe",
+    "email",
+    "feedback"
+  ],
+  "textdomain": "plover-form",
+  "attributes": {
+    "ref": {
+      "type": "number"
+    },
+    "id": {
+      "type": "string"
+    },
+    "variationName": {
+      "type": "string",
+      "default": ""
+    },
+    "thanksType": {
+      "type": "string",
+      "enum": [
+        "text",
+        "redirect"
+      ],
+      "default": "text"
+    },
+    "thanksHeading": {
+      "type": "string",
+      "default": "All set!"
+    },
+    "thanksMessage": {
+      "type": "string",
+      "default": "Thanks for your submission."
+    },
+    "thanksRedirect": {
+      "type": "string",
+      "default": ""
+    },
+    "showGoBack": {
+      "type": "boolean",
+      "default": true
+    },
+    "showSummary": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "supports": {
+    "listView": true,
+    "interactivity": true,
+    "color": {
+      "link": true,
+      "gradients": true
+    },
+    "html": false,
+    "spacing": {
+      "padding": true,
+      "margin": true,
+      "blockGap": true
+    },
+    "align": [
+      "wide",
+      "full"
+    ],
+    "layout": {
+      "default": {
+        "type": "flex",
+        "flexWrap": "wrap",
+        "orientation": "horizontal",
+        "justifyContent": "left",
+        "verticalAlignment": "top"
+      },
+      "allowSwitching": false,
+      "allowEditing": true,
+      "allowOrientation": true,
+      "allowVerticalAlignment": true,
+      "allowJustification": true,
+      "allowWrap": false
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true,
+      "__experimentalDefaultControls": {
+        "color": true,
+        "radius": true,
+        "style": true,
+        "width": true
+      }
+    }
+  },
+  "usesContext": [
+    "plover-form/form",
+    "plover-form/steps"
+  ],
+  "providesContext": {
+    "plover-form/form-class-name": "className"
+  },
+  "viewScriptModule": "file:./view.js",
+  "editorScript": "file:./index.js",
+  "editorStyle": [
+    "file:./index.min.css",
+    "plover-form-editor",
+    "plover-form-utils"
+  ],
+  "style": "file:./style-index.min.css"
+}

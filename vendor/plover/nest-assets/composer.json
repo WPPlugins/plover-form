@@ -1,0 +1,28 @@
+{
+    "name": "plover/nest-assets",
+    "type": "library",
+    "keywords": [
+        "wordpress",
+        "plover",
+        "nest",
+        "assets"
+    ],
+    "homepage": "https://wpplover.com/",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "WP Plover",
+            "email": "team@wpplover.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Plover\\Nest\\Assets\\": "src/"
+        }
+    },
+    "require": {
+        "plover/nest": "^1.1",
+        "plover/toolkit": "^1.0",
+        "plover/nest-config": "^1.0"
+    }
+}

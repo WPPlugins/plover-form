@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/options",
+  "title": "Options",
+  "category": "plover-form-blocks",
+  "description": "A collection of option blocks",
+  "allowedBlocks": [
+    "plover-form/option"
+  ],
+  "parent": [
+    "plover-form/field-multiple-choice",
+    "plover-form/field-single-choice"
+  ],
+  "attributes": {
+    "type": {
+      "type": "string",
+      "default": "checkbox"
+    }
+  },
+  "supports": {
+    "spacing": {
+      "blockGap": false,
+      "padding": true,
+      "margin": true
+    },
+    "color": {
+      "text": false,
+      "background": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true,
+      "__experimentalDefaultControls": {
+        "color": true,
+        "radius": true,
+        "style": true,
+        "width": true
+      }
+    }
+  },
+  "providesContext": {
+    "plover-form/field-options-type": "type"
+  },
+  "usesContext": [
+    "plover-form/field-synced"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.min.css"
+}

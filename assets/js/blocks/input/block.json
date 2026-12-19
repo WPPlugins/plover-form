@@ -1,0 +1,78 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/input",
+  "title": "Input",
+  "category": "plover-form-blocks",
+  "description": "An input for form fields.",
+  "keywords": [
+    "form",
+    "input"
+  ],
+  "textdomain": "plover-form",
+  "parent": [
+    "plover-form/field-text",
+    "plover-form/field-name",
+    "plover-form/field-email",
+    "plover-form/field-number",
+    "plover-form/field-textarea",
+    "plover-form/field-select",
+    "plover-form/field-url"
+  ],
+  "attributes": {
+    "placeholder": {
+      "type": "string",
+      "default": ""
+    },
+    "type": {
+      "type": "string"
+    },
+    "min": {
+      "type": "number"
+    },
+    "max": {
+      "type": "number"
+    }
+  },
+  "supports": {
+    "reusable": false,
+    "html": false,
+    "color": {
+      "text": true,
+      "background": true,
+      "gradients": false
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true,
+      "__experimentalDefaultControls": {
+        "color": true,
+        "radius": true,
+        "style": true,
+        "width": true
+      }
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalFontStyle": true,
+      "__experimentalTextTransform": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalDefaultControls": {
+        "fontSize": true
+      }
+    }
+  },
+  "usesContext": [
+    "plover-form/field",
+    "plover-form/field-synced"
+  ],
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.min.css",
+  "style": "file:./style-index.min.css"
+}

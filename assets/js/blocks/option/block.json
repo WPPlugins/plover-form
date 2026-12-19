@@ -1,0 +1,69 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/option",
+  "title": "Option",
+  "category": "plover-form-blocks",
+  "description": "An option for a form choice field.",
+  "keywords": [
+    "form",
+    "option"
+  ],
+  "textdomain": "plover-form",
+  "parent": [
+    "plover-form/field-checkbox",
+    "plover-form/options"
+  ],
+  "attributes": {
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "requiredText": {
+      "type": "string",
+      "default": ""
+    },
+    "requiredIndicator": {
+      "type": "string",
+      "enum": [
+        "default",
+        "text",
+        "none"
+      ],
+      "default": "default"
+    }
+  },
+  "supports": {
+    "reusable": false,
+    "html": false,
+    "splitting": true,
+    "color": {
+      "text": true,
+      "background": false,
+      "gradients": false
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalFontStyle": true,
+      "__experimentalTextTransform": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalDefaultControls": {
+        "fontSize": true
+      }
+    }
+  },
+  "usesContext": [
+    "plover-form/field",
+    "plover-form/field-default-value",
+    "plover-form/field-options-type",
+    "plover-form/field-required",
+    "plover-form/field-required-indicator",
+    "plover-form/field-synced"
+  ],
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.min.css"
+}

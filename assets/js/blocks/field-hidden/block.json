@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-hidden",
+  "title": "Hidden field",
+  "category": "plover-form-blocks",
+  "description": "Invisible to site visitors. Allows you to store extra values with each form submission.",
+  "keywords": [
+    "field",
+    "hidden"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js"
+}

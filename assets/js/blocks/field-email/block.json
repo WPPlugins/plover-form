@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plover-form/field-email",
+  "title": "Email field",
+  "category": "plover-form-blocks",
+  "description": "Collect the site visitor’s email.",
+  "keywords": [
+    "field",
+    "email"
+  ],
+  "textdomain": "plover-form",
+  "editorScript": "file:./index.js"
+}
